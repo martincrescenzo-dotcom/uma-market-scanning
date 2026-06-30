@@ -1,0 +1,122 @@
+title_id,sub_segment,seniority,language,title,notes
+T1A.001,1A,-1,EN,F&B Manager,Standalone too broad — lock to institution
+T1A.002,1A,-1,EN,Restaurant Manager,Standalone too broad — lock to institution
+T1A.003,1A,-1,EN,Restaurant Operations Manager,Lock to institution
+T1A.004,1A,-1,EN,Assistant F&B Director,Reachable + relevant
+T1A.005,1A,-1,EN,Deputy F&B Director,Reachable + relevant
+T1A.006,1A,-1,EN,F&B Operations Manager,Lock to institution
+T1A.007,1A,-1,EN,Hospitality Manager,Lock to institution
+T1A.008,1A,-1,EN,Food Operations Manager,Lock to institution
+T1A.009,1A,-1,EN,Café Manager,Underdog entry — flagship boutique cafés
+T1A.010,1A,-1,EN,Boutique Café Manager,Underdog entry
+T1A.011,1A,-1,EN,F&B Coordinator,Junior — only at very senior institutions
+T1A.012,1A,-1,EN,Restaurant Group Manager,Lock to institution
+T1A.013,1A,-1,FR,Responsable F&B,Lock to institution
+T1A.014,1A,-1,FR,Manager F&B,Lock to institution
+T1A.015,1A,-1,FR,Responsable Restauration,Lock to institution
+T1A.016,1A,-1,FR,Adjoint au Directeur F&B,Reachable + relevant
+T1A.017,1A,-1,FR,Directeur Adjoint Restauration,Reachable + relevant
+T1A.018,1A,-1,FR,Responsable Opérations Restauration,Lock to institution
+T1A.019,1A,-1,FR,Responsable Hospitalité,Lock to institution
+T1A.020,1A,-1,FR,Manager Restauration,Lock to institution
+T1A.021,1A,-1,IT,Responsabile F&B,Lock to institution
+T1A.022,1A,-1,IT,Manager F&B,Lock to institution
+T1A.023,1A,-1,IT,Responsabile Ristorazione,Lock to institution
+T1A.024,1A,-1,IT,Vice Direttore F&B,Reachable + relevant
+T1A.025,1A,-1,IT,Manager Ristorazione,Lock to institution
+T1A.026,1A,-1,ES,Responsable F&B,Lock to institution
+T1A.027,1A,-1,ES,Gerente F&B,Lock to institution
+T1A.028,1A,-1,ES,Subdirector A&B,Reachable + relevant
+T1A.029,1A,-1,DE,F&B Manager,Lock to institution
+T1A.030,1A,-1,DE,Stellvertretender F&B Direktor,Reachable + relevant
+T1A.031,1A,-1,JA,F&Bマネージャー,Lock to institution
+T1A.032,1A,-1,JA,副F&B部長,Reachable + relevant
+T1A.101,1A,target,EN,F&B Director,Primary target title
+T1A.102,1A,target,EN,Director of Food and Beverage,Primary target title
+T1A.103,1A,target,EN,Director of F&B,Primary target title
+T1A.104,1A,target,EN,Head of Food and Beverage,Primary target title
+T1A.105,1A,target,EN,Head of F&B,Primary target title
+T1A.106,1A,target,EN,Director of Hospitality,Primary target title
+T1A.107,1A,target,EN,Director of Restaurants,Primary target title
+T1A.108,1A,target,EN,Director of Culinary Operations,Verify non-chef
+T1A.109,1A,target,EN,Director of F&B Operations,Primary target title
+T1A.110,1A,target,EN,Director of Food Concept,Less common
+T1A.111,1A,target,EN,Brand Director Food,Maison-side title
+T1A.112,1A,target,EN,Maison Director Food,Maison-specific
+T1A.113,1A,target,EN,Director Food Division,Group-level title
+T1A.114,1A,target,EN,Head of Food Operations,Primary target title
+T1A.115,1A,target,FR,Directeur F&B,Primary target title
+T1A.116,1A,target,FR,Directeur de la Restauration,Primary target title
+T1A.117,1A,target,FR,Directeur Food and Beverage,Primary target title
+T1A.118,1A,target,FR,Directeur de la Division Restauration,Group-level
+T1A.119,1A,target,FR,Directeur de l'Hospitalité,Primary target title
+T1A.120,1A,target,FR,Directeur Métier Food,Maison-specific
+T1A.121,1A,target,FR,Directeur Concept Restauration,Less common
+T1A.122,1A,target,FR,Directeur des Restaurants,Primary target title
+T1A.123,1A,target,FR,Directeur du Pôle Food,Group-level
+T1A.124,1A,target,IT,Direttore F&B,Primary target title
+T1A.125,1A,target,IT,Direttore Ristorazione,Primary target title
+T1A.126,1A,target,IT,Direttore Food and Beverage,Primary target title
+T1A.127,1A,target,IT,Direttore Divisione Food,Group-level
+T1A.128,1A,target,IT,Direttore Hospitality,Primary target title
+T1A.129,1A,target,IT,Direttore Concept Ristorativo,Less common
+T1A.130,1A,target,IT,Direttore dei Ristoranti,Primary target title
+T1A.131,1A,target,ES,Director de A&B,Primary target title
+T1A.132,1A,target,ES,Director de Alimentos y Bebidas,Primary target title
+T1A.133,1A,target,ES,Director de Restauración,Primary target title
+T1A.134,1A,target,ES,Director de la División de A&B,Group-level
+T1A.135,1A,target,ES,Director de Hospitalidad,Primary target title
+T1A.136,1A,target,JA,F&B部長,Primary target title
+T1A.137,1A,target,JA,飲食事業部長,Primary target title
+T1A.138,1A,target,JA,ホスピタリティ部長,Primary target title
+T1A.139,1A,target,JA,F&Bディレクター,Primary target title
+T1A.140,1A,target,DE,F&B Direktor,Primary target title
+T1A.141,1A,target,DE,Direktor Food and Beverage,Primary target title
+T1A.142,1A,target,DE,Leiter Food and Beverage,Primary target title
+T1A.143,1A,target,DE,Direktor Gastronomie,Primary target title
+T1A.144,1A,target,DE,Direktor Hospitality,Primary target title
+T1A.201,1A,+1,EN,VP Food and Beverage,Strategic context
+T1A.202,1A,+1,EN,VP F&B,Strategic context
+T1A.203,1A,+1,EN,Vice President F&B,Strategic context
+T1A.204,1A,+1,EN,Senior Vice President F&B,Strategic context
+T1A.205,1A,+1,EN,Global Head of F&B,Group-level
+T1A.206,1A,+1,EN,Group Director F&B,Group-level
+T1A.207,1A,+1,EN,Group F&B Director,Group-level
+T1A.208,1A,+1,EN,Chief Hospitality Officer,Executive-level
+T1A.209,1A,+1,EN,COO Hospitality,Executive-level
+T1A.210,1A,+1,FR,Vice-Président F&B,Strategic context
+T1A.211,1A,+1,FR,Directeur Général Restauration,Group-level
+T1A.212,1A,+1,FR,Directeur Groupe F&B,Group-level
+T1A.213,1A,+1,IT,Vice Presidente F&B,Strategic context
+T1A.214,1A,+1,IT,Direttore Generale Ristorazione,Group-level
+T1A.215,1A,+1,IT,Direttore Generale Divisione Food,Group-level
+T1A.216,1A,+1,ES,Vicepresidente A&B,Strategic context
+T1A.217,1A,+1,ES,Director General A&B,Group-level
+T1A.218,1A,+1,JA,F&B副社長,Strategic context
+T1A.219,1A,+1,DE,Vizepräsident F&B,Strategic context
+T1A.301,1A,+2,EN,General Manager,Verify maison or hotel
+T1A.302,1A,+2,EN,Managing Director,Verify food division
+T1A.303,1A,+2,EN,CEO,Verify food maison
+T1A.304,1A,+2,EN,President Food Division,Group-level
+T1A.305,1A,+2,EN,Maison Director,Maison-specific
+T1A.306,1A,+2,FR,Directeur Général,Verify food maison
+T1A.307,1A,+2,FR,Président Directeur Général,Verify food maison
+T1A.308,1A,+2,FR,Directeur de la Maison,Maison-specific
+T1A.309,1A,+2,IT,Direttore Generale,Verify food maison
+T1A.310,1A,+2,IT,Amministratore Delegato,Verify food maison
+T1A.311,1A,+2,ES,Director General,Verify food maison
+T1A.312,1A,+2,ES,Director de la Maison,Maison-specific
+T1A.313,1A,+2,DE,Geschäftsführer,Verify food maison
+T1A.401,1A,lateral,EN,Director of Brand Hospitality,Adjacent profile
+T1A.402,1A,lateral,EN,Director of Maison Hospitality,Maison-specific
+T1A.403,1A,lateral,EN,Head of Café Operations,Underdog entry
+T1A.404,1A,lateral,EN,Head of Maison Restaurants,Maison-specific
+T1A.405,1A,lateral,EN,Head of Boutique Hospitality,Underdog entry
+T1A.406,1A,lateral,EN,Director of Café Concepts,Underdog entry
+T1A.407,1A,lateral,EN,Hospitality and Café Director,Combined remit
+T1A.408,1A,lateral,EN,Director Food and Hospitality Experiences,Maison-specific
+T1A.409,1A,lateral,FR,Directeur Hospitalité de Marque,Maison-specific
+T1A.410,1A,lateral,FR,Directeur Café et Restauration,Combined remit
+T1A.411,1A,lateral,FR,Directeur des Concepts Café,Underdog entry
+T1A.412,1A,lateral,IT,Direttore Caffè e Ristorazione,Combined remit
+T1A.413,1A,lateral,IT,Direttore Concept Caffè,Underdog entry

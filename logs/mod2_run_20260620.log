@@ -1,0 +1,45 @@
+  [2A.D001] 15 url(s) kept (6 calls)
+  [2A.D002] 3 url(s) kept (6 calls)
+  [2A.D003/ch] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D003/uk] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D003/fr] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D003] 0 url(s) kept (4 calls)
+  [2A.D004/fr] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D004] 0 url(s) kept (2 calls)
+  [2A.D005] 7 url(s) kept
+  [2A.D006] 1 url(s) kept (4 calls)
+  [2A.D007/es] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D007/it] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D007/fr] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D007/uk] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D007] 5 url(s) kept (5 calls)
+  [2A.D008] 19 url(s) kept (4 calls)
+  [2A.D009/de] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D009/ch] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D009/at] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D009] 0 url(s) kept (3 calls)
+  [2A.D010] 3 url(s) kept
+  [2A.D011] 24 url(s) kept (5 calls)
+  [2A.D012] 19 url(s) kept (3 calls)
+  [2A.D013] 0 url(s) kept (5 calls)
+  [2A.D014] 45 url(s) kept (4 calls)
+  [2A.D015] 28 url(s) kept (6 calls)
+  [2A.D016] 54 url(s) kept (6 calls)
+  [2A.D017] 27 url(s) kept (6 calls)
+  [2A.D018] 8 url(s) kept (4 calls)
+  [2A.D019] 27 url(s) kept (4 calls)
+  [2A.D020/es] ERROR TimeoutError: The read operation timed out — call skipped
+  [2A.D020] 20 url(s) kept (6 calls)
+  [2A.D021] 10 url(s) kept (2 calls)
+  [2A.D022] 26 url(s) kept (7 calls)
+  [2A.D023] 36 url(s) kept (4 calls)
+  [2A.D024] 48 url(s) kept (5 calls)
+  [2A.D025] 28 url(s) kept (2 calls)
+  [2A.D026] 30 url(s) kept (3 calls)
+  [2A.D029/ch] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D029/uk] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D029] 4 url(s) kept (4 calls)
+  [2A.D030] 18 url(s) kept (4 calls)
+
+Done. 505 rows this run (339 new); 505 total in harvests/harvest_20260620_233720.csv
+Registry updated -> module2_dork_registry.csv

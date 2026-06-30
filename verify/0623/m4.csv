@@ -1,0 +1,12 @@
+dork_id,url,title,snippet,harvest_date,duplicate,verification_status,hook_density,route_to_module,notes
+4A.D011,https://uk.linkedin.com/in/apoorva-sripathi-76013938,,,20260622,false,WRONG_MODULE,,5,
+4A.D008,https://bs.linkedin.com/in/candia-dean-210389190,,,20260622,false,WRONG_MODULE,,3,
+4A.D003,https://it.linkedin.com/in/civran,,,20260622,false,FAIL_GATE1,,,
+4A.D008,https://au.linkedin.com/in/dean-boone-53987a51,,,20260622,false,WRONG_MODULE,,6,
+4A.D008,https://au.linkedin.com/in/dean-gibson-498a8a167,,,20260622,false,WRONG_MODULE,,3,
+4A.D008,https://hr.linkedin.com/in/dean-jandrecic-b96336102,,,20260622,false,WRONG_MODULE,,3,
+4A.D008,https://za.linkedin.com/in/dean-pretorius-530602b1,,,20260622,false,WRONG_MODULE,,3,
+4A.D008,https://au.linkedin.com/in/dean-upston-0365037b,,,20260622,false,WRONG_MODULE,,6,
+4A.D008,https://au.linkedin.com/in/dean-wongsin-26a368360,,,20260622,false,WRONG_MODULE,,3,
+4A.D011,https://www.linkedin.com/in/grace-wade-1a4907134,,,20260622,false,WRONG_MODULE,,5,
+4A.D005,https://www.linkedin.com/in/jillian-de-gezelle-280a035,,,20260622,false,PASS,,,

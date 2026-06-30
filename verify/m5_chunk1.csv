@@ -1,0 +1,131 @@
+dork_id,url,title,snippet,harvest_date,duplicate,verification_status,hook_density,route_to_module,notes
+5A.D018,https://www.linkedin.com/in/abenaanimsomuah,,,20260621,false,PASS,,,
+5A.D018,https://www.linkedin.com/in/adam-reiner-39387b29,,,20260621,false,PASS,,,
+5A.D009,https://www.linkedin.com/in/adrianalopezs,,,20260621,false,FAIL_GATE1,,,
+5A.D007,https://th.linkedin.com/in/aekkachaiangkulthivakorn,,,20260622,false,NEEDS_REVIEW,,,
+5A.D015,https://uk.linkedin.com/in/alex-ianniello-9595a8233,,,20260621,false,FAIL_GATE2,,,
+5A.D003,https://ca.linkedin.com/in/alexbielak,,,20260621,false,PASS,,,
+5A.D006,https://it.linkedin.com/in/alfonsodelforno,,,20260621,false,PASS,,,
+5A.D011,https://uk.linkedin.com/in/alice-shields-92939412b,,,20260621,false,PASS,,,
+5A.D020,https://www.linkedin.com/in/alicia-kennedy-71352983,,,20260621,false,PASS,,,
+5A.D016,https://www.linkedin.com/in/alicia-zenozain,,,20260621,false,FAIL_GATE2,,,
+5A.D008,https://uk.linkedin.com/in/alistair-cooper-mw-5ab289b,,,20260621,false,PASS,,,
+5A.D017,https://www.linkedin.com/in/allegrabenamotz,,,20260621,false,WRONG_MODULE,,6,
+5A.D003,https://www.linkedin.com/in/allison-milam-47853753,,,20260621,false,NEEDS_REVIEW,,,
+5A.D007,https://hk.linkedin.com/in/ambrose-leung-1926b282,,,20260622,false,NEEDS_REVIEW,,,
+5A.D013,https://www.linkedin.com/in/amelialevin,,,20260621,false,PASS,,,, EIC and cookbook author; strong editorial agency.
+5A.D001,https://au.linkedin.com/in/amira-georgy-7a053288,,,20260621,false,FAIL_GATE1,,,, not premium.
+5A.D016,https://www.linkedin.com/in/amit-gulati-a16504134,,,20260621,false,WRONG_MODULE,,6,, no writing.
+5A.D013,https://www.linkedin.com/in/amycavanaugh,,,20260621,false,PASS,,,
+5A.D022,https://www.linkedin.com/in/anahad-o-connor-85610041,,,20260621,false,FAIL_GATE2,,,, not food/ingredient focus; ex-NYT general reporter.
+5A.D015,https://www.linkedin.com/in/andimurphy13,,,20260621,false,PASS,,,, an established food podcast (5C).
+5A.D013,https://www.linkedin.com/in/andrea-strong-a64270a,,,20260621,false,PASS,,,
+5A.D016,https://www.linkedin.com/in/andresoharaplotnik,,,20260621,false,PASS,,,
+5A.D022,https://www.linkedin.com/in/andrew-murfett-055519b,,,20260621,false,FAIL_GATE2,,,
+5A.D011,https://ca.linkedin.com/in/andrewcoppolino,,,20260621,false,PASS,,,
+5A.D022,https://fr.linkedin.com/in/andrewjefford,,,20260621,false,PASS,,,, FT); established writer.
+5A.D008,https://au.linkedin.com/in/angus-hughson-8474438,,,20260621,false,PASS,,,
+5A.D019,https://vn.linkedin.com/in/aniruddha-ghosal-3a8468188,,,20260621,false,FAIL_GATE2,,,
+5A.D020,https://ie.linkedin.com/in/anke-klitzing-046a12a6,,,20260621,false,WRONG_MODULE,,4,
+5A.D001,https://www.linkedin.com/in/anna-stockwell-a05b337,,,20260621,false,PASS,,,
+5A.D011,https://ca.linkedin.com/in/anne-desbrisay-90387a20,,,20260621,false,PASS,,,
+5A.D008,https://uk.linkedin.com/in/anne-krebiehl-mw-90ba0013,,,20260621,false,PASS,,,
+5A.D013,https://www.linkedin.com/in/annelies-zijderveld-10b7334,,,20260621,false,FAIL_GATE2,,,
+5A.D022,https://uk.linkedin.com/in/annie-gray-a16a5a20,,,20260621,false,PASS,,,, author and broadcaster; established food writing.
+5A.D011,https://in.linkedin.com/in/antoinelewis,,,20260621,false,PASS,,,, 15+ years; established output.
+5A.D024,https://in.linkedin.com/in/aritra-sarkar-277a6913,,,20260621,false,FAIL_GATE2,,,, not food; no food track record.
+5A.D003,https://www.linkedin.com/in/audreymorg,,,20260621,false,PASS,,,
+5A.D011,https://au.linkedin.com/in/besha-rodell-2834626a,,,20260621,false,PASS,,,, two decades; strong agency.
+5A.D020,https://www.linkedin.com/in/bethani-england-345528b3,,,20260621,false,FAIL_GATE2,,,
+5A.D001,https://www.linkedin.com/in/bethmckibben,,,20260621,false,PASS,,,
+5A.D008,https://www.linkedin.com/in/bethwillard/,,,20260621,false,PASS,,,
+5A.D003,https://www.linkedin.com/in/betsy-andrews-89b31932,,,20260621,false,PASS,,,
+5A.D001,https://www.linkedin.com/in/betty-terry-7b28397,,,20260621,false,NEEDS_REVIEW,,,
+5A.D001,https://www.linkedin.com/in/bill-leblond-62684a3,,,20260621,false,PASS,,,
+5A.D022,https://www.linkedin.com/in/bill-white-835b0b8,,,20260621,false,FAIL_GATE1,,,
+5A.D008,https://www.linkedin.com/in/brenna-ritchey-475b96112,,,20260621,false,NEEDS_REVIEW,,,
+5A.D017,https://it.linkedin.com/in/brianhoganstewart,,,20260621,false,NEEDS_REVIEW,,,, not his own role; current employer not determinable.
+5A.D016,https://www.linkedin.com/in/brittany-george-1348581a2,,,20260621,false,FAIL_GATE2,,,
+5A.D008,https://www.linkedin.com/in/brycewiatrak,,,20260621,false,PASS,,,
+5A.D009,https://www.linkedin.com/in/cal-peternell-9a6432160,,,20260621,false,PASS,,,
+5A.D003,https://www.linkedin.com/in/caleb-pershan-43877940,,,20260621,false,PASS,,,
+5A.D006,https://it.linkedin.com/in/camillamicheletti,,,20260621,false,PASS,,,
+5A.D006,https://it.linkedin.com/in/carlo-passera-166a2049,,,20260621,false,PASS,,,
+5A.D011,https://uk.linkedin.com/in/carolyn-humphries-mihpe-a55273193,,,20260621,false,PASS,,,
+5A.D018,https://www.linkedin.com/in/carolyn-jung-096a047,,,20260621,false,PASS,,,
+5A.D011,https://uk.linkedin.com/in/catherine-phipps-12608a29,,,20260621,false,PASS,,,
+5A.D015,https://www.linkedin.com/in/catherine-smart-30156711,,,20260621,false,PASS,,,
+5A.D018,https://www.linkedin.com/in/cathy-erway-90320974,,,20260621,false,PASS,,,
+5A.D006,https://it.linkedin.com/in/cavalleris,,,20260621,false,PASS,,,
+5A.D017,https://tr.linkedin.com/in/cemre-torun-8570949,,,20260621,false,PASS,,,
+5A.D013,https://www.linkedin.com/in/chandra-ram,,,20260621,false,PASS,,,
+5A.D001,https://www.linkedin.com/in/cheryl-slocum-4a596013,,,20260621,false,PASS,,,
+5A.D006,https://it.linkedin.com/in/chiara-cauda-30a03129b/it,,,20260621,false,PASS,,,
+5A.D007,https://in.linkedin.com/in/chirrag-guha-b2805117a,,,20260621,false,NEEDS_REVIEW,,,
+5A.D009,https://www.linkedin.com/in/christinaxenos,,,20260621,false,FAIL_GATE1,,,
+5A.D018,https://uk.linkedin.com/in/christine-france-59b5b4a,,,20260621,false,PASS,,,
+5A.D020,https://uk.linkedin.com/in/christine-hayes-b589a76,,,20260621,false,PASS,,,
+5A.D002,https://www.linkedin.com/in/christine-muhlke-bb9a019b,,,20260621,false,PASS,,,
+5A.D008,https://uk.linkedin.com/in/christinemarsiglio,,,20260621,false,NEEDS_REVIEW,,,
+5A.D022,https://uk.linkedin.com/in/christopher-browne-a7845524,,,20260621,false,FAIL_GATE2,,,
+5A.D015,https://www.linkedin.com/in/christopher-truitt-122395121,,,20260621,false,NEEDS_REVIEW,,,
+5A.D020,https://ca.linkedin.com/in/cindachavich,,,20260621,false,PASS,,,
+5A.D022,https://www.linkedin.com/in/colleen-sen-2b7aa9109,,,20260621,false,PASS,,,
+5A.D013,https://www.linkedin.com/in/cynthianims,,,20260621,false,PASS,,,
+5A.D018,https://www.linkedin.com/in/dan-ahern-57994943,,,20260621,false,PASS,,,
+5A.D016,https://www.linkedin.com/in/dan-pashman-b0258b8,,,20260621,false,PASS,,,
+5A.D020,https://www.linkedin.com/in/danayoulin,,,20260621,false,PASS,,,, senior role.
+5A.D018,https://www.linkedin.com/in/daniellecentoni,,,20260621,false,PASS,,,, editor and author.
+5A.D013,https://www.linkedin.com/in/davemcintyre,,,20260621,false,PASS,,,
+5A.D009,https://www.linkedin.com/in/david-hagedorn-2610207,,,20260621,false,PASS,,,
+5A.D018,https://www.linkedin.com/in/dean-fearing-633b25100,,,20260621,false,WRONG_MODULE,,3,
+5A.D013,https://www.linkedin.com/in/debbiekoenig,,,20260621,false,PASS,,,
+5A.D020,https://www.linkedin.com/in/devon-o-brien,,,20260621,false,FAIL_GATE1,,,, not premium food.
+5A.D017,https://www.linkedin.com/in/devraferst,,,20260621,false,PASS,,,
+5A.D020,https://www.linkedin.com/in/dianamoutsopoulos,,,20260621,false,NEEDS_REVIEW,,,
+5A.D018,https://www.linkedin.com/in/diane-morgan-9550a68,,,20260621,false,PASS,,,, 17 titles.
+5A.D013,https://www.linkedin.com/in/dianne-jacob-86b0182,,,20260621,false,PASS,,,, author and writing coach (Will Write for Food); food agency.
+5A.D022,https://www.linkedin.com/in/donna-minkowitz-a87b8b5,,,20260621,false,FAIL_GATE2,,,
+5A.D008,https://fr.linkedin.com/in/dr-chris-howard,,,20260621,false,PASS,,,
+5A.D022,https://uk.linkedin.com/in/dr-lindsay-middleton-36a187214,,,20260621,false,WRONG_MODULE,,4,
+5A.D003,https://www.linkedin.com/in/drewlazor,,,20260621,false,PASS,,,
+5A.D002,https://www.linkedin.com/in/dylanhenschen,,,20260621,false,FAIL_GATE1,,,
+5A.D015,https://www.linkedin.com/in/eddiezamora,,,20260621,false,FAIL_GATE2,,,
+5A.D024,https://www.linkedin.com/in/eileen-garvin-68574313,,,20260621,false,FAIL_GATE2,,,, not food writing; no food track record.
+5A.D003,https://www.linkedin.com/in/elaineandscottharris,,,20260621,false,PASS,,,
+5A.D008,https://www.linkedin.com/in/elin-mccoy-28251b6,,,20260621,false,PASS,,,
+5A.D006,https://it.linkedin.com/in/elio-ghisalberti-5519325,,,20260621,false,PASS,,,
+5A.D001,https://au.linkedin.com/in/elisa-pietrantonio-570a27b,,,20260621,false,FAIL_GATE1,,,, not premium.
+5A.D015,https://www.linkedin.com/in/elise-wiggins-4347b6149,,,20260621,false,FAIL_GATE2,,,
+5A.D008,https://fr.linkedin.com/in/elizabeth-gabay-mw,,,20260621,false,PASS,,,
+5A.D003,https://www.linkedin.com/in/elizabethchilders,,,20260621,false,FAIL_GATE2,,,, not current identity.
+5A.D016,https://www.linkedin.com/in/elton-langland-8a2b682b,,,20260621,false,FAIL_GATE2,,,, not editorial role.
+5A.D001,https://www.linkedin.com/in/emily-weinstein-54828199,,,20260621,false,PASS,,,
+5A.D011,https://www.linkedin.com/in/emma-christensen-b851916,,,20260621,false,PASS,,,, 20 years and four cookbooks; established agency.
+5A.D016,https://www.linkedin.com/in/emma-morgenstern-25945818,,,20260621,false,PASS,,,
+5A.D008,https://www.linkedin.com/in/ericguido,,,20260621,false,PASS,,,
+5A.D011,https://www.linkedin.com/in/ericjoonho,,,20260621,false,PASS,,,
+5A.D016,https://www.linkedin.com/in/erika-romero-a64651a3,,,20260621,false,PASS,,,
+5A.D003,https://za.linkedin.com/in/estee-kershoff-4958a532,,,20260621,false,PASS,,,
+5A.D015,https://www.linkedin.com/in/esther-marie-caspino-06813b59,,,20260621,false,FAIL_GATE2,,,
+5A.D003,https://www.linkedin.com/in/estherlellis,,,20260621,false,FAIL_GATE2,,,, not premium food journalism.
+5A.D022,https://fr.linkedin.com/in/filep-motwary,,,20260621,false,FAIL_GATE2,,,
+5A.D020,https://uk.linkedin.com/in/filip-verheyden-111a62226,,,20260621,false,PASS,,,
+5A.D017,https://www.linkedin.com/in/flora-tsapovsky-a387415a,,,20260621,false,PASS,,,, Bon Appetit, CN Traveler.
+5A.D020,https://gr.linkedin.com/in/florentia-kythreotou-084a6b36,,,20260621,false,NEEDS_REVIEW,,,
+5A.D020,https://www.linkedin.com/in/francescafurey,,,20260621,false,NEEDS_REVIEW,,,
+5A.D006,https://it.linkedin.com/in/francesco-pensovecchio-5b93537b,,,20260621,false,PASS,,,, director of Wineinsicily, Gambero Rosso (whitelist) work.
+5A.D006,https://it.linkedin.com/in/francesco-saverio-intorcia-420a96aa,,,20260621,false,FAIL_GATE2,,,
+5A.D022,https://www.linkedin.com/in/francine-segan-60a0a231,,,20260621,false,PASS,,,
+5A.D009,https://uk.linkedin.com/in/frankie-unsworth-8733809,,,20260621,false,NEEDS_REVIEW,,,
+5A.D016,https://www.linkedin.com/in/franklin-lopez-300172133,,,20260621,false,WRONG_MODULE,,3,
+5A.D015,https://uk.linkedin.com/in/freddy-clode-60472755,,,20260621,false,PASS,,,
+5A.D001,https://uk.linkedin.com/in/gabriella-english-87688912b,,,20260621,false,NEEDS_REVIEW,,,
+5A.D018,https://www.linkedin.com/in/gabriellagershenson,,,20260621,false,PASS,,,, editor and journalist; established agency.
+5A.D024,https://www.linkedin.com/in/gail-shepherd-18247220,,,20260621,false,FAIL_GATE2,,,
+5A.D022,https://ca.linkedin.com/in/garry-marr-9880003,,,20260621,false,FAIL_GATE2,,,, not food.
+5A.D018,https://uk.linkedin.com/in/genevieve-taylor-3309a032,,,20260621,false,PASS,,,
+5A.D001,https://uk.linkedin.com/in/george-shaw-4a21966,,,20260621,false,FAIL_GATE1,,,
+5A.D020,https://uk.linkedin.com/in/georgia-spanos-a3293793,,,20260621,false,NEEDS_REVIEW,,,
+5A.D024,https://www.linkedin.com/in/georgiahunter,,,20260621,false,FAIL_GATE2,,,
+5A.D018,https://www.linkedin.com/in/gina-depalma-58821626,,,20260621,false,PASS,,,

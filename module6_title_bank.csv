@@ -1,0 +1,97 @@
+title_id,sub_segment,seniority,language,title,notes
+T6A.001,6A,target,EN,Founder,Primary target
+T6A.002,6A,target,EN,Co-Founder,Primary target
+T6A.003,6A,target,EN,Founder and CEO,Primary target
+T6A.004,6A,target,EN,Founder and Chairman,Primary target
+T6A.005,6A,target,EN,CEO,Primary target — verify founder-led
+T6A.006,6A,target,EN,Managing Director,Primary target
+T6A.007,6A,target,EN,President,Primary target
+T6A.008,6A,target,EN,Owner,Family/heritage business
+T6A.009,6A,target,EN,Chief Brand Officer,Brand-side
+T6A.010,6A,target,EN,Head of Ingredients,Product-side leader
+T6A.011,6A,target,EN,Head of Sourcing,Product-side leader
+T6A.012,6A,target,EN,Chief Product Officer,Senior product leader
+T6A.013,6A,target,EN,VP Product,Senior product leader
+T6A.014,6A,target,FR,Fondateur,Primary target
+T6A.015,6A,target,FR,Co-Fondateur,Primary target
+T6A.016,6A,target,FR,Fondateur et CEO,Primary target
+T6A.017,6A,target,FR,Directeur Général,Primary target
+T6A.018,6A,target,FR,Président,Primary target
+T6A.019,6A,target,FR,Propriétaire,Heritage business
+T6A.020,6A,target,FR,Directeur de la Marque,Brand-side
+T6A.021,6A,target,FR,Directeur Sourcing,Product-side leader
+T6A.022,6A,target,IT,Fondatore,Primary target
+T6A.023,6A,target,IT,Co-Fondatore,Primary target
+T6A.024,6A,target,IT,Amministratore Delegato,Primary target
+T6A.025,6A,target,IT,Direttore Generale,Primary target
+T6A.026,6A,target,IT,Presidente,Primary target
+T6A.027,6A,target,IT,Proprietario,Heritage business
+T6A.028,6A,target,ES,Fundador,Primary target
+T6A.029,6A,target,ES,Co-Fundador,Primary target
+T6A.030,6A,target,ES,Director General,Primary target
+T6A.031,6A,target,ES,Propietario,Heritage business
+T6A.032,6A,target,JA,創業者,Primary target
+T6A.033,6A,target,JA,CEO,Primary target
+T6A.034,6A,-1,EN,VP Operations,Lock to institution
+T6A.035,6A,-1,EN,Head of Operations,Lock to institution
+T6A.036,6A,-1,EN,Director of Sourcing,Lock to institution
+T6A.037,6A,-1,EN,Marketing Director,Lock to institution
+T6A.038,6A,-1,EN,General Manager,Lock to institution
+T6A.039,6A,+1,EN,Chairman,Strategic
+T6A.040,6A,+1,EN,Executive Chairman,Strategic
+T6A.041,6A,+1,EN,Board Director,Strategic
+T6A.042,6B,target,EN,Founder,Primary target distributor
+T6A.043,6B,target,EN,Owner,Primary target distributor
+T6A.044,6B,target,EN,CEO,Primary target distributor
+T6A.045,6B,target,EN,Managing Director,Primary target distributor
+T6A.046,6B,target,EN,General Manager,Primary target distributor
+T6A.047,6B,target,EN,Head of Sourcing,Primary target distributor
+T6A.048,6B,target,EN,Director of Buying,Primary target distributor
+T6A.049,6B,target,EN,Specialty Foods Director,Distributor specialty division
+T6A.050,6B,target,EN,Premium Category Director,Distributor specialty division
+T6A.051,6B,target,EN,Truffle Buyer,Specialist distributor
+T6A.052,6B,target,EN,Caviar Buyer,Specialist distributor
+T6A.053,6B,target,EN,Cheese Buyer Wholesale,Specialist distributor
+T6A.054,6B,target,EN,Chefs Account Manager,Distributor restaurant-facing
+T6A.055,6B,target,EN,Restaurant Account Director,Distributor restaurant-facing
+T6A.056,6B,target,FR,Fondateur Distributeur,Primary distributor
+T6A.057,6B,target,FR,Directeur Sourcing Distributeur,Primary distributor
+T6A.058,6B,target,FR,Acheteur Wholesale,Primary distributor
+T6A.059,6B,target,FR,Acheteur Restaurant,Primary distributor
+T6A.060,6B,target,IT,Fondatore Distributore,Primary distributor
+T6A.061,6B,target,IT,Direttore Vendite Ristoranti,Distributor restaurant
+T6A.062,6B,target,ES,Fundador Distribuidor,Primary distributor
+T6A.063,6B,target,ES,Director Distribución Premium,Primary distributor
+T6A.064,6C,target,EN,General Partner,VC primary
+T6A.065,6C,target,EN,Managing Partner,VC primary
+T6A.066,6C,target,EN,Partner,VC primary
+T6A.067,6C,target,EN,Investment Director,VC primary
+T6A.068,6C,target,EN,Principal,VC primary
+T6A.069,6C,target,EN,Investment Manager,VC mid-level
+T6A.070,6C,target,EN,Senior Associate,VC -1
+T6A.071,6C,target,EN,Vice President,PE/VC mid-level
+T6A.072,6C,target,EN,Director,Corp dev / strategic
+T6A.073,6C,target,EN,Head of Investments,Family office
+T6A.074,6C,target,EN,Investment Officer,Family office
+T6A.075,6C,target,EN,Chief Investment Officer,Senior family office
+T6A.076,6C,target,EN,Head of Food Investments,Specialist VC
+T6A.077,6C,target,EN,Head of Premium Consumer,Specialist VC
+T6A.078,6C,target,EN,VP Corporate Development Food,Corp dev
+T6A.079,6C,target,EN,Director Corporate Development,Corp dev
+T6A.080,6C,target,EN,Head of Strategic Investments Food,Corp dev
+T6A.081,6C,target,FR,Associé Gérant,VC primary
+T6A.082,6C,target,FR,Directeur des Investissements,VC primary
+T6A.083,6C,target,FR,Directeur Développement Stratégique,Corp dev
+T6A.084,6C,target,IT,Socio Direttore,VC primary
+T6A.085,6C,target,IT,Direttore Investimenti,VC primary
+T6A.086,6C,-1,EN,Senior Associate,VC -1 reachable
+T6A.087,6C,-1,EN,Associate,VC -1 reachable
+T6A.088,6C,-1,EN,Investment Analyst,VC -1
+T6A.089,6C,+1,EN,Founder Partner,VC firm founder
+T6A.090,6C,+1,EN,Chairman,Strategic
+T6A.091,6A+6B+6C,lateral,EN,Strategic Advisor,Cross-cutting advisor role
+T6A.092,6A+6B+6C,lateral,EN,Board Member Food,Cross-cutting board role
+T6A.093,6A+6B+6C,lateral,EN,Operating Partner,VC operating role
+T6A.094,6A,lateral,EN,Brand Ambassador,Founder-adjacent role
+T6A.095,6A+6B,lateral,FR,Conseil Stratégique,Strategic advisor French
+T6A.096,6A+6B,lateral,IT,Consigliere Strategico,Strategic advisor Italian

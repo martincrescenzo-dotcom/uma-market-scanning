@@ -1,0 +1,107 @@
+title_id,sub_segment,seniority,language,title,notes
+T3A.001,3A,target,EN,Chef-Owner,Primary target
+T3A.002,3A,target,EN,Chef Proprietor,Primary target
+T3A.003,3A,target,EN,Head Chef,Primary target at top restaurant
+T3A.004,3A,target,EN,Executive Chef,Primary target
+T3A.005,3A,target,EN,Patron Chef,Primary target
+T3A.006,3A,target,EN,Owner Chef,Primary target
+T3A.007,3A,target,FR,Chef-Propriétaire,Primary target
+T3A.008,3A,target,FR,Chef Propriétaire,Primary target
+T3A.009,3A,target,FR,Chef de Cuisine,Primary target
+T3A.010,3A,target,FR,Chef Exécutif,Primary target
+T3A.011,3A,target,FR,Chef Étoilé,Primary target
+T3A.012,3A,target,IT,Chef Proprietario,Primary target
+T3A.013,3A,target,IT,Chef Patron,Primary target
+T3A.014,3A,target,IT,Executive Chef,Primary target
+T3A.015,3A,target,IT,Capo Cuoco,Primary target
+T3A.016,3A,target,ES,Chef Propietario,Primary target
+T3A.017,3A,target,ES,Chef Ejecutivo,Primary target
+T3A.018,3A,target,JA,オーナーシェフ,Primary target
+T3A.019,3A,target,JA,料理長,Primary target
+T3A.020,3A,target,JA,エグゼクティブシェフ,Primary target
+T3A.021,3A,-1,EN,Sous Chef,Lock to top restaurant
+T3A.022,3A,-1,EN,Senior Sous Chef,Lock to top restaurant
+T3A.023,3A,-1,EN,Chef de Cuisine,Primary at less than 3-star institutional kitchens
+T3A.024,3A,-1,EN,Head Chef de Partie,Lock to top restaurant
+T3A.025,3A,-1,FR,Sous-Chef,Lock to top restaurant
+T3A.026,3A,-1,FR,Second de Cuisine,Lock to top restaurant
+T3A.027,3A,+1,EN,Group Executive Chef,Multi-property chef
+T3A.028,3A,+1,EN,Culinary Director,Group level
+T3A.029,3A,+1,EN,Group Culinary Director,Multi-property chef
+T3A.030,3A,+1,EN,Corporate Executive Chef,Multi-property chef
+T3A.031,3A,+1,FR,Directeur Culinaire,Group level
+T3A.032,3A,+1,FR,Chef Coordinateur,Multi-property chef
+T3A.033,3B,target,EN,Executive Chef,Primary target at palace hotel
+T3A.034,3B,target,EN,Head Chef,Primary target at palace hotel
+T3A.035,3B,target,EN,Director of Culinary,Primary target at maison
+T3A.036,3B,target,EN,Head of Culinary,Primary target at maison
+T3A.037,3B,target,EN,Culinary Director,Primary target at hotel group
+T3A.038,3B,target,EN,Group Culinary Director,Hotel group level
+T3A.039,3B,target,EN,Cluster Executive Chef,Hotel cluster
+T3A.040,3B,target,EN,Director of Food Development,Maison culinary lead
+T3A.041,3B,target,EN,R&D Chef,Primary at maison
+T3A.042,3B,target,EN,Pastry Chef,Pastry chef at top restaurant or maison
+T3A.043,3B,target,FR,Chef Exécutif Palace,Primary at palace hotel
+T3A.044,3B,target,FR,Directeur Culinaire,Maison culinary lead
+T3A.045,3B,target,FR,Directeur Création Culinaire,Maison culinary creation
+T3A.046,3B,target,FR,Chef Pâtissier,Pastry chef at top tier
+T3A.047,3B,target,FR,Chef Pâtissier Exécutif,Executive pastry chef
+T3A.048,3B,target,IT,Direttore Culinario,Hotel group level
+T3A.049,3B,target,IT,Chef Esecutivo,Palace hotel executive chef
+T3A.050,3B,target,JA,シェフ・ド・キュイジーヌ,Hotel exec chef
+T3A.051,3B,target,JA,料理ディレクター,Hotel group culinary direction
+T3A.052,3B,-1,EN,Sous Chef Palace,Lock to palace hotel
+T3A.053,3B,-1,EN,Junior Sous Chef,Lock to palace hotel
+T3A.054,3B,-1,EN,Pastry Sous Chef,Lock to palace hotel
+T3A.055,3B,-1,FR,Sous-Chef Palace,Lock to palace hotel
+T3A.056,3B,+1,EN,Vice President Culinary,Hotel group level
+T3A.057,3B,+1,EN,Chief Culinary Officer,Executive level
+T3A.058,3B,+1,EN,Global Culinary Director,Hotel group level
+T3A.059,3B,+1,FR,Vice-Président Culinaire,Hotel group level
+T3A.060,3C,target,EN,Culinary Consultant,Independent or group affiliate
+T3A.061,3C,target,EN,Chef Consultant,Independent or group affiliate
+T3A.062,3C,target,EN,Senior Culinary Consultant,Independent or group affiliate
+T3A.063,3C,target,EN,Restaurant Concept Developer,Consultancy role
+T3A.064,3C,target,EN,Menu Development Consultant,Consultancy role
+T3A.065,3C,target,EN,Director Culinary Innovation,Consultancy role
+T3A.066,3C,target,EN,Head of Culinary R&D,Consultancy role
+T3A.067,3C,target,EN,Director of Culinary Operations Consulting,Consulting arm
+T3A.068,3C,target,FR,Consultant Culinaire,Consultancy role
+T3A.069,3C,target,FR,Chef Consultant,Consultancy role
+T3A.070,3C,target,FR,Directeur Innovation Culinaire,Consultancy role
+T3A.071,3C,target,FR,Conseiller Culinaire,Consultancy role
+T3A.072,3C,target,IT,Consulente Culinario,Consultancy role
+T3A.073,3C,target,IT,Direttore Innovazione Culinaria,Consultancy role
+T3A.074,3D,target,EN,Director of Sourcing (restaurant),Primary target — kitchen-side
+T3A.075,3D,target,EN,Head Buyer Restaurant,Primary target
+T3A.076,3D,target,EN,Senior Sourcing Manager Restaurant,Primary target
+T3A.077,3D,target,EN,Director of Procurement Restaurant Group,Primary target
+T3A.078,3D,target,EN,Kitchen Manager,Verify ingredient remit
+T3A.079,3D,target,EN,Restaurant Sourcing Director,Primary target
+T3A.080,3D,target,EN,Forager,Niche but documented role (Noma legacy)
+T3A.081,3D,target,EN,Senior Forager,Niche role
+T3A.082,3D,target,EN,Pantry Manager,Verify ingredient remit
+T3A.083,3D,target,FR,Directeur Sourcing Restaurant,Primary target
+T3A.084,3D,target,FR,Acheteur Restaurant,Primary target
+T3A.085,3D,target,FR,Responsable Achats Cuisine,Primary target
+T3A.086,3D,target,FR,Économe,Restaurant traditional buyer role
+T3A.087,3D,target,IT,Buyer Ristorante,Primary target
+T3A.088,3D,target,IT,Responsabile Acquisti Cucina,Primary target
+T3A.089,3D,target,IT,Direttore Approvvigionamenti,Primary target
+T3A.090,3D,target,JA,食材調達責任者,Primary target
+T3A.091,3D,target,JA,キッチンマネージャー,Primary target
+T3A.092,3D,target,JA,フォレジャー,Primary target — Noma-influenced
+T3A.093,3D,-1,EN,Junior Sourcing Manager,Lock to top restaurant
+T3A.094,3D,-1,EN,Sourcing Specialist Restaurant,Lock to top restaurant
+T3A.095,3D,-1,FR,Acheteur Junior,Lock to top restaurant
+T3A.096,3D,+1,EN,Group Director Sourcing,Multi-property level
+T3A.097,3D,+1,EN,Director Procurement Restaurant Group,Multi-property level
+T3A.098,3D,+1,FR,Directeur Groupe Sourcing,Multi-property level
+T3A.099,3A+3B,lateral,EN,Bocuse d'Or Laureate,Award designation
+T3A.100,3A+3B,lateral,EN,Meilleur Ouvrier de France,MOF designation
+T3A.101,3A+3B,lateral,EN,Master Chef France,Maître Cuisinier de France designation
+T3A.102,3A+3B,lateral,EN,Master Chef Italy,Maestro di Cucina
+T3A.103,3A+3B,lateral,EN,Cook Alliance Chef (Slow Food),Slow Food Cooks' Alliance member
+T3A.104,3A+3B,lateral,FR,Maître Cuisinier de France,MOF / Maître Cuisinier
+T3A.105,3A+3B,lateral,FR,Meilleur Ouvrier de France Cuisine,MOF Cuisine
+T3A.106,3A+3B,lateral,IT,Maestro di Cucina,Italian designation

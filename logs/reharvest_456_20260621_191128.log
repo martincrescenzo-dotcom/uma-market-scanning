@@ -1,0 +1,94 @@
+===== MODULE 5 (Sun Jun 21 19:11:28 2026) =====
+  [5A.D001] 25 url(s) kept (2 calls)
+  [5A.D002] 18 url(s) kept (2 calls)
+  [5A.D003] 20 url(s) kept (2 calls)
+  [5A.D004] 0 url(s) kept
+  [5A.D005] 0 url(s) kept
+  [5A.D006] 20 url(s) kept (2 calls)
+  [5A.D007/jp] ERROR URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)> — call skipped
+  [5A.D007] 0 url(s) kept (2 calls)
+  [5A.D008] 27 url(s) kept (3 calls)
+  [5A.D009] 26 url(s) kept (3 calls)
+  [5A.D010] 0 url(s) kept (2 calls)
+  [5A.D011] 26 url(s) kept (3 calls)
+  [5A.D012] 33 url(s) kept (3 calls)
+  [5A.D013] 19 url(s) kept (3 calls)
+  [5A.D014] 5 url(s) kept (3 calls)
+  [5A.D015] 20 url(s) kept (3 calls)
+  [5A.D016] 21 url(s) kept (2 calls)
+  [5A.D017] 23 url(s) kept (4 calls)
+  [5A.D018] 28 url(s) kept (5 calls)
+  [5A.D019] 27 url(s) kept (5 calls)
+  [5A.D020] 33 url(s) kept (4 calls)
+  [5A.D022] 41 url(s) kept (4 calls)
+  [5A.D023/us] ERROR URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)> — call skipped
+  [5A.D023] 35 url(s) kept (5 calls)
+  [5A.D024] 28 url(s) kept (5 calls)
+
+Done. 475 rows this run (445 new); 475 total in harvests/harvest_20260621_191129.csv
+Registry updated -> module5_dork_registry.csv
+===== MODULE 6 (Sun Jun 21 19:24:36 2026) =====
+  [6A.D001] 32 url(s) kept (5 calls)
+  [6A.D002] 20 url(s) kept
+  [6A.D003] 33 url(s) kept (5 calls)
+  [6A.D004] 20 url(s) kept
+  [6A.D005/us] ERROR URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)> — call skipped
+  [6A.D005/uk] ERROR URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)> — call skipped
+  [6A.D005] 0 url(s) kept (2 calls)
+  [6A.D006/us] ERROR URLError: <urlopen error [Errno 11001] getaddrinfo failed> — call skipped
+  [6A.D006/uk] ERROR URLError: <urlopen error [Errno 11001] getaddrinfo failed> — call skipped
+  [6A.D006/fr] ERROR URLError: <urlopen error [Errno 11001] getaddrinfo failed> — call skipped
+  [6A.D006] 0 url(s) kept (3 calls)
+  [6A.D007/fr] ERROR URLError: <urlopen error [Errno 11001] getaddrinfo failed> — call skipped
+  [6A.D007/it] ERROR URLError: <urlopen error [Errno 11001] getaddrinfo failed> — call skipped
+  [6A.D007/es] ERROR URLError: <urlopen error [Errno 11001] getaddrinfo failed> — call skipped
+  [6A.D007] 0 url(s) kept (3 calls)
+  [6A.D008/us] ERROR URLError: <urlopen error [Errno 11001] getaddrinfo failed> — call skipped
+  [6A.D008] 0 url(s) kept
+  [6A.D009/us] ERROR URLError: <urlopen error [Errno 11001] getaddrinfo failed> — call skipped
+  [6A.D009/uk] ERROR URLError: <urlopen error [Errno 11001] getaddrinfo failed> — call skipped
+  [6A.D009] 10 url(s) kept (3 calls)
+  [6A.D010] 20 url(s) kept (3 calls)
+  [6A.D011] 29 url(s) kept (5 calls)
+  [6A.D012/us] ERROR RemoteDisconnected: Remote end closed connection without response — call skipped
+  [6A.D012] 0 url(s) kept
+  [6A.D013] 0 url(s) kept
+  [6A.D014] 29 url(s) kept (5 calls)
+  [6A.D015] 37 url(s) kept (3 calls)
+  [6A.D016] 39 url(s) kept (4 calls)
+  [6A.D017] 28 url(s) kept (5 calls)
+  [6A.D018] 53 url(s) kept (4 calls)
+  [6A.D019/fr] ERROR RemoteDisconnected: Remote end closed connection without response — call skipped
+  [6A.D019] 11 url(s) kept (3 calls)
+  [6A.D020] 10 url(s) kept (2 calls)
+  [6A.D021] 29 url(s) kept (3 calls)
+  [6A.D022] 39 url(s) kept (2 calls)
+  [6A.D024] 20 url(s) kept
+  [6A.D026] 19 url(s) kept (2 calls)
+
+Done. 478 rows this run (449 new); 478 total in harvests/harvest_20260621_192437.csv
+Registry updated -> module6_dork_registry.csv
+===== MODULE 4 (excl D001/D002/D004) (Sun Jun 21 19:35:19 2026) =====
+  [4A.D003/ch] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D003] 0 url(s) kept (2 calls)
+  [4A.D005/us] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D005/uk] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D005] 0 url(s) kept (2 calls)
+  [4A.D006/mx] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D006/co] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D006/ar] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D006/cr] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D006] 0 url(s) kept (4 calls)
+  [4A.D007/uk] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D007/us] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D007/fr] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D007/it] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D007/es] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D007/au] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D007] 0 url(s) kept (6 calls)
+  [4A.D008/uk] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D008/us] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D008/fr] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D008/it] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D008/au] HTTP 429 Too Many Requests — call skipped (not retried)
+  [4A.D008] 0 url(s) kept (5 calls)

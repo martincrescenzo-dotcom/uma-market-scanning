@@ -1,0 +1,72 @@
+dork_id,url,title,snippet,harvest_date,duplicate,verification_status,hook_density,route_to_module,notes
+1A.D006,https://it.linkedin.com/in/abig%C3%A9l-moln%C3%A1r-b26714235,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://fr.linkedin.com/in/adrien-audibert-ab070a38,,,20260622,false,NEEDS_REVIEW,,,
+1A.D001,https://fr.linkedin.com/in/alban-avisse-8071b1b7,,,20260622,false,PASS,,,
+1A.D001,https://fr.linkedin.com/in/alexandre-larvoir-5346b78a,,,20260622,false,PASS,,,
+1A.D015,https://it.linkedin.com/in/amedeo-zugnaz,,,20260622,false,PASS,,,
+1A.D022,https://uk.linkedin.com/in/andrea-liverano-335037157,,,20260622,false,FAIL_GATE2,,,, not Director/Head
+1A.D015,https://it.linkedin.com/in/andrea-medaglia-739b5460,,,20260622,false,PASS,,,
+1A.D015,https://it.linkedin.com/in/andrea-menicatti-b284b51a,,,20260622,false,PASS,,,
+1A.D006,https://www.linkedin.com/in/angelica-velasco-7b6254b2,,,20260622,false,FAIL_GATE1,,,
+1A.D001,https://at.linkedin.com/in/anmaier,,,20260622,false,NEEDS_REVIEW,,,
+1A.D022,https://uk.linkedin.com/in/anna-pinna-7a264813a,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://uk.linkedin.com/in/anna-warwas-369669101,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://uk.linkedin.com/in/antoniodandrea,,,20260622,false,FAIL_GATE2,,,
+1A.D006,https://es.linkedin.com/in/barbara-tollendal-02667515/it,,,20260622,false,FAIL_GATE1,,,, not verified prestige; Gucci is past
+1A.D022,https://uk.linkedin.com/in/bec-klippel-065399166?trk=org-employees_profile-result-card_result-card_full-click,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://uk.linkedin.com/in/bertie-kirjak-a21b88197,,,20260622,false,FAIL_GATE2,,,
+1A.D006,https://www.linkedin.com/in/bobbie-krieger-787a2360,,,20260622,false,NEEDS_REVIEW,,,, not F&B; function not determinable from snippet
+1A.D022,https://uk.linkedin.com/in/callum-evans-662a48115,,,20260622,false,FAIL_GATE2,,,, not Director/Head
+1A.D001,https://id.linkedin.com/in/carlo-bevilacqua-42b20559/en,,,20260622,false,PASS,,,
+1A.D015,https://it.linkedin.com/in/chiara-romeo-626a3753,,,20260622,false,FAIL_GATE2,,,
+1A.D006,https://www.linkedin.com/in/chris-tay-437880108,,,20260622,false,FAIL_GATE1,,,
+1A.D015,https://it.linkedin.com/in/claudia-soracco-1b717829b,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://uk.linkedin.com/in/daniel-briscoe-8222401b4,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://uk.linkedin.com/in/dario-de-rosa-3a6a52254,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://uk.linkedin.com/in/davide-durante-13139339,,,20260622,false,NEEDS_REVIEW,,,
+1A.D022,https://uk.linkedin.com/in/debora-brogi,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://it.linkedin.com/in/domenico-pizzo-78962a90,,,20260622,false,PASS,,,, A Belmond Hotel (W1A.004) — Director of F&B
+1A.D022,https://www.linkedin.com/in/erin-davey-1aa96322a,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://www.linkedin.com/in/florencia-gallo-b026b2100,,,20260622,false,FAIL_GATE2,,,
+1A.D015,https://www.linkedin.com/in/florentxhani/it,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://uk.linkedin.com/in/francesco-di-meglio-1a42762a,,,20260622,false,FAIL_GATE2,,,, no strategic remit
+1A.D006,https://www.linkedin.com/in/giuseppe-vitiello-78656637,,,20260622,false,FAIL_GATE1,,,, not verified prestige
+1A.D022,https://www.linkedin.com/in/gregor-raible-40330132,,,20260622,false,PASS,,,
+1A.D022,https://www.linkedin.com/in/hayley-nemeth-20481299,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://fr.linkedin.com/in/hugo-lef%C3%A8vre-b1068471,,,20260622,false,FAIL_GATE1,,,, not on whitelist nor a verified prestige body
+1A.D015,https://fr.linkedin.com/in/ilan-luttway-aa9a86200,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://uk.linkedin.com/in/jacobo-cepeda-a0a019220,,,20260622,false,FAIL_GATE2,,,
+1A.D015,https://www.linkedin.com/in/jeff-bill-26a902132,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://fr.linkedin.com/in/jonathan-deneau-93a32556,,,20260622,false,PASS,,,
+1A.D006,https://www.linkedin.com/in/jonny-thyne-78233393,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://hk.linkedin.com/in/karolina-nikiforova-21062b7a,,,20260622,false,PASS,,,
+1A.D006,https://www.linkedin.com/in/lisa-blackstone-83a154bb,,,20260622,false,FAIL_GATE1,,,
+1A.D015,https://it.linkedin.com/in/luca-pannacciulli-395109b6,,,20260622,false,PASS,,,
+1A.D022,https://www.linkedin.com/in/managerswh-amanda-craig-86a0a483,,,20260622,false,FAIL_GATE2,,,
+1A.D015,https://it.linkedin.com/in/marco-paolini-66078159,,,20260622,false,PASS,,,
+1A.D022,https://uk.linkedin.com/in/martina-dellagnolo-bb61b9148,,,20260622,false,FAIL_GATE2,,,
+1A.D015,https://it.linkedin.com/in/marzia-soliani-218535201,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://uk.linkedin.com/in/matteo-baccanelli-77157992,,,20260622,false,FAIL_GATE1,,,, not a verified prestige body; Belmond is past
+1A.D006,https://www.linkedin.com/in/michael-marchand-3086a2b5,,,20260622,false,FAIL_GATE1,,,
+1A.D022,https://uk.linkedin.com/in/michele-iacoviello-328785b7,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://uk.linkedin.com/in/natasha-singh21390,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://mc.linkedin.com/in/nicolas-gandillet-986617b3,,,20260622,false,PASS,,,, Forbes 5-Star) — Directeur des restaurants
+1A.D022,https://uk.linkedin.com/in/olivia-raeside-b6050b1b9,,,20260622,false,NEEDS_REVIEW,,,
+1A.D015,https://it.linkedin.com/in/omar-loza-b5a54ba4,,,20260622,false,FAIL_GATE2,,,
+1A.D015,https://it.linkedin.com/in/paolo-alberto-malesci-23bb687b,,,20260622,false,WRONG_MODULE,6,Chairman & MD of a real-estate investment firm — independent investor/founder,
+1A.D022,https://uk.linkedin.com/in/paolo-falciatori-733735215,,,20260622,false,FAIL_GATE2,,,
+1A.D015,https://it.linkedin.com/in/paolo-pomante,,,20260622,false,FAIL_GATE2,,,
+1A.D006,https://it.linkedin.com/in/patrizio-amici-44193a204,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://fr.linkedin.com/in/pierre-verdier-990912104,,,20260622,false,PASS,,,
+1A.D015,https://it.linkedin.com/in/rebecca-parisi-906692265,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://pt.linkedin.com/in/rita-vale-332b04b6,,,20260622,false,PASS,,,, A Belmond Hotel (W1A.004) — Director of F&B
+1A.D022,https://uk.linkedin.com/in/rosario-messina-589b5252,,,20260622,false,FAIL_GATE2,,,
+1A.D015,https://fr.linkedin.com/in/sabine-brunner-1583b78,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://www.linkedin.com/in/salvatore-maltese-97756b342,,,20260622,false,FAIL_GATE2,,,
+1A.D022,https://uk.linkedin.com/in/sebastian-badoi-aa84b6186,,,20260622,false,FAIL_GATE2,,,
+1A.D015,https://it.linkedin.com/in/sofia-cova-3aaa6ab7,,,20260622,false,NEEDS_REVIEW,,,
+1A.D015,https://it.linkedin.com/in/stefano-minuto-321b5046,,,20260622,false,PASS,,,
+1A.D001,https://fr.linkedin.com/in/thierry-di-tullio-19a5a219,,,20260622,false,PASS,,,
+1A.D001,https://uk.linkedin.com/in/thomas-borghi-mca,,,20260622,false,PASS,,,, A Belmond Hotel (W1A.004) — Director of F&B
+1A.D001,https://fr.linkedin.com/in/thomas-rubeli-4b6b7b178,,,20260622,false,FAIL_GATE2,,,
+1A.D001,https://ai.linkedin.com/in/volodymyrlaka,,,20260622,false,PASS,,,, A Belmond Hotel (W1A.004) — Director of F&B Division

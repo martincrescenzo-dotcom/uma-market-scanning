@@ -1,0 +1,50 @@
+=== resume_pass start Mon Jun 22 12:48:57     2026 ===
+probe OK (Mon Jun 22 12:49:01     2026)
+===== MODULE 4 (excl D001/D002/D004) (Mon Jun 22 12:49:01     2026) =====
+  [4A.D003] 23 url(s) kept (2 calls)
+  [4A.D005] 20 url(s) kept (2 calls)
+  [4A.D006] 20 url(s) kept (4 calls)
+  [4A.D007] 35 url(s) kept (6 calls)
+  [4A.D008] 31 url(s) kept (5 calls)
+  [4A.D009] 29 url(s) kept (4 calls)
+  [4A.D010] 0 url(s) kept (3 calls)
+  [4A.D011] 27 url(s) kept (3 calls)
+  [4A.D012] 20 url(s) kept
+  [4A.D013] 20 url(s) kept (3 calls)
+  [4A.D014] 31 url(s) kept (5 calls)
+  [4A.D015] 4 url(s) kept (4 calls)
+  [4A.D016] 30 url(s) kept (4 calls)
+  [4A.D017] 0 url(s) kept (7 calls)
+  [4A.D018] 43 url(s) kept (4 calls)
+  [4A.D019] 39 url(s) kept (4 calls)
+  [4A.D020] 35 url(s) kept (5 calls)
+  [4A.D021] 24 url(s) kept (4 calls)
+
+Done. 431 rows this run (398 new); 431 total in harvests/harvest_20260622_124905.csv
+Registry updated -> module4_dork_registry.csv
+===== RE-RUN 5A.D007 (Mon Jun 22 13:00:01     2026) =====
+  [5A.D007] 19 url(s) kept (2 calls)
+
+Done. 19 rows this run (19 new); 19 total in harvests/harvest_20260622_130001.csv
+Registry updated -> module5_dork_registry.csv
+===== RE-RUN module 6 error-zeroed (Mon Jun 22 13:00:13     2026) =====
+  [6A.D005] 0 url(s) kept (2 calls)
+  [6A.D006] 24 url(s) kept (3 calls)
+  [6A.D007] 38 url(s) kept (3 calls)
+  [6A.D008] 0 url(s) kept
+  [6A.D012] 0 url(s) kept
+  [6A.D013/us] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [6A.D013] 0 url(s) kept
+
+Done. 62 rows this run (61 new); 62 total in harvests/harvest_20260622_130014.csv
+Registry updated -> module6_dork_registry.csv
+===== SYNC (Mon Jun 22 13:01:56     2026) =====
+  enriched\enriched_20260621.csv: 138 profile rows, 0 new
+  enriched/enrichment_ready_results.csv: 10 profile rows, 0 new
+
+Master: 2172 → 2519 people (+347 this sync)
+  by state: HARVESTED=1521  NEEDS_REVIEW=88  FAIL=601  NO_CONTACT=67  ENRICHED=242
+  category labeled on 242 ENRICHED contacts
+
+Wrote master_contacts.csv and logs/ (batch_log.csv, dork_yield.csv)
+=== resume_pass DONE Mon Jun 22 13:01:57     2026 ===

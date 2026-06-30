@@ -1,0 +1,38 @@
+=== suspects_pass start Mon Jun 22 15:12:25     2026 ===
+probe OK (Mon Jun 22 15:12:28     2026)
+===== MODULE 1 suspects (Mon Jun 22 15:12:28     2026) =====
+  [1A.D001] 27 url(s) kept (3 calls)
+  [1A.D006] 23 url(s) kept (4 calls)
+  [1A.D015] 29 url(s) kept (4 calls)
+  [1A.D022] 27 url(s) kept (3 calls)
+
+Done. 106 rows this run (71 new); 106 total in harvests/harvest_20260622_151229.csv
+Registry updated -> module1_dork_registry.csv
+===== MODULE 2 suspects (Mon Jun 22 15:14:32     2026) =====
+  [2A.D003] 11 url(s) kept (4 calls)
+  [2A.D004/fr] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D004/ch] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D004] 0 url(s) kept (2 calls)
+  [2A.D009/ch] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D009/at] ERROR RuntimeError: Google hasn't returned any results for this query. — call skipped
+  [2A.D009] 0 url(s) kept (3 calls)
+  [2A.D013] 0 url(s) kept (5 calls)
+
+Done. 11 rows this run (3 new); 11 total in harvests/harvest_20260622_151433.csv
+Registry updated -> module2_dork_registry.csv
+===== MODULE 3 suspects (Mon Jun 22 15:16:10     2026) =====
+  [3A.D023] 0 url(s) kept
+  [3A.D024] 0 url(s) kept
+
+Done. 0 rows this run (0 new); 0 total in harvests/harvest_20260622_151611.csv
+Registry updated -> module3_dork_registry.csv
+===== SYNC (Mon Jun 22 15:16:18     2026) =====
+  enriched\enriched_20260621.csv: 138 profile rows, 0 new
+  enriched/enrichment_ready_results.csv: 10 profile rows, 0 new
+
+Master: 2519 → 2593 people (+74 this sync)
+  by state: HARVESTED=1595  NEEDS_REVIEW=88  FAIL=601  NO_CONTACT=67  ENRICHED=242
+  category labeled on 242 ENRICHED contacts
+
+Wrote master_contacts.csv and logs/ (batch_log.csv, dork_yield.csv)
+=== suspects_pass DONE Mon Jun 22 15:16:19     2026 ===

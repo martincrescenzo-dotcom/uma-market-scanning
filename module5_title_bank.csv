@@ -1,0 +1,81 @@
+title_id,sub_segment,seniority,language,title,notes
+T5A.001,5A,target,EN,Editor-in-Chief,Primary target at publication
+T5A.002,5A,target,EN,Editorial Director,Primary target at publication
+T5A.003,5A,target,EN,Food Editor,Primary target
+T5A.004,5A,target,EN,Senior Food Editor,Primary target
+T5A.005,5A,target,EN,Food Director,Primary target
+T5A.006,5A,target,EN,Food and Wine Editor,Primary target
+T5A.007,5A,target,EN,Restaurant Editor,Primary target
+T5A.008,5A,target,EN,Wine Editor,Primary target
+T5A.009,5A,target,EN,Drinks Editor,Primary target
+T5A.010,5A,target,EN,Executive Editor Food,Primary target
+T5A.011,5A,target,EN,Features Editor (food),Primary target — lock to food publication
+T5A.012,5A,target,EN,Deputy Editor,Lock to qualifying publication
+T5A.013,5A,target,EN,Managing Editor,Lock to qualifying publication
+T5A.014,5A,target,FR,Rédacteur en Chef,Primary target
+T5A.015,5A,target,FR,Rédactrice en Chef,Primary target
+T5A.016,5A,target,FR,Directeur de la Rédaction,Primary target
+T5A.017,5A,target,FR,Directrice de la Rédaction,Primary target
+T5A.018,5A,target,FR,Chef de Rubrique Cuisine,Primary target
+T5A.019,5A,target,FR,Rédacteur Cuisine,Primary target
+T5A.020,5A,target,FR,Journaliste Gastronomique,Primary target
+T5A.021,5A,target,FR,Chroniqueur Gastronomique,Primary target
+T5A.022,5A,target,FR,Critique Gastronomique,Primary target
+T5A.023,5A,target,IT,Direttore Editoriale,Primary target
+T5A.024,5A,target,IT,Caporedattore,Primary target
+T5A.025,5A,target,IT,Redattore Gastronomia,Primary target
+T5A.026,5A,target,IT,Giornalista Enogastronomico,Primary target
+T5A.027,5A,target,IT,Critico Gastronomico,Primary target
+T5A.028,5A,target,ES,Director Editorial,Primary target
+T5A.029,5A,target,ES,Redactor Jefe,Primary target
+T5A.030,5A,target,ES,Periodista Gastronómico,Primary target
+T5A.031,5A,target,ES,Crítico Gastronómico,Primary target
+T5A.032,5A,target,JA,編集長,Primary target
+T5A.033,5A,target,JA,フード編集者,Primary target
+T5A.034,5A,target,JA,フードライター,Primary target
+T5A.035,5A,-1,EN,Senior Writer Food,Lock to qualifying publication
+T5A.036,5A,-1,EN,Staff Writer Food,Lock to qualifying publication
+T5A.037,5A,-1,EN,Contributing Editor Food,Lock to qualifying publication
+T5A.038,5A,-1,EN,Associate Editor Food,Lock to qualifying publication
+T5A.039,5A,-1,EN,Editorial Assistant Food,Junior — lock to top-tier publication
+T5A.040,5A,-1,FR,Journaliste Senior,Lock to qualifying publication
+T5A.041,5A,-1,FR,Rédacteur Cuisine,Lock to qualifying publication
+T5A.042,5A,+1,EN,Editorial Director Lifestyle,Multi-publication
+T5A.043,5A,+1,EN,Group Editorial Director,Publishing group level
+T5A.044,5A,+1,FR,Directeur de la Publication,Publishing group level
+T5A.045,5B,target,EN,Freelance Food Writer,Independent
+T5A.046,5B,target,EN,Independent Food Writer,Independent
+T5A.047,5B,target,EN,Freelance Food Journalist,Independent
+T5A.048,5B,target,EN,Food Columnist,Independent or contributor
+T5A.049,5B,target,EN,Restaurant Critic,Lock to qualifying publication
+T5A.050,5B,target,EN,Food Critic,Lock to qualifying publication
+T5A.051,5B,target,EN,Author Cookbook,Cookbook author
+T5A.052,5B,target,EN,Food Author,Primary target — books on food culture
+T5A.053,5B,target,EN,Food Essayist,Long-form food writing
+T5A.054,5B,target,EN,Wine Writer,Wine specialty
+T5A.055,5B,target,EN,Wine Author,Cookbook author wine
+T5A.056,5B,target,EN,Contributing Writer Food,Established freelance
+T5A.057,5B,target,FR,Journaliste Indépendant Gastronomie,Independent
+T5A.058,5B,target,FR,Auteur Culinaire,Cookbook author
+T5A.059,5B,target,FR,Chroniqueur Indépendant,Independent
+T5A.060,5B,target,FR,Critique Restaurant,Independent or contributor
+T5A.061,5B,target,IT,Giornalista Indipendente Enogastronomia,Independent
+T5A.062,5B,target,IT,Autore Culinario,Cookbook author
+T5A.063,5B,target,ES,Periodista Independiente Gastronomía,Independent
+T5A.064,5B,target,ES,Autor Culinario,Cookbook author
+T5A.065,5C,target,EN,Editor (Substack newsletter),Substack writer
+T5A.066,5C,target,EN,Writer (Substack),Substack writer
+T5A.067,5C,target,EN,Founder (food Substack),Substack founder
+T5A.068,5C,target,EN,Publisher (food newsletter),Newsletter publisher
+T5A.069,5C,target,EN,Podcast Host (food),Podcast host
+T5A.070,5C,target,EN,Producer (food podcast),Podcast producer
+T5A.071,5C,target,EN,Newsletter Founder Food,Newsletter founder
+T5A.072,5C,target,FR,Fondateur Newsletter Cuisine,French newsletter
+T5A.073,5C,target,FR,Auteur Newsletter,French newsletter
+T5A.074,5A+5B+5C,lateral,EN,Cookbook Author,Cookbook author cross-cutting
+T5A.075,5A+5B,lateral,EN,Author and Journalist,Hybrid author-journalist
+T5A.076,5A+5B,lateral,EN,Editor-at-Large,Senior cross-cutting role
+T5A.077,5A+5B,lateral,EN,Columnist,Column-format writer
+T5A.078,5A+5B,lateral,FR,Chroniqueur,Column-format writer
+T5A.079,5A+5B+5C,lateral,EN,Food Historian and Writer,Cross-cutting
+T5A.080,5A+5B+5C,lateral,EN,Cookbook Author and Columnist,Cross-cutting

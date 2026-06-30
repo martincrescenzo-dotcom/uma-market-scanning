@@ -1,0 +1,106 @@
+whitelist_id,sub_segment,institution,country,prestige_tier,verification_body,verification_evidence,notes
+W3A.001,3A,Guy Savoy (Paris),FR,1,3 Michelin Stars + World 50 Best Academy,3-star since 2002,Chef-owner Guy Savoy
+W3A.002,3A,Alain Ducasse au Plaza Athénée,FR,1,3 Michelin Stars + La Liste top 100,3-star,Group culinary direction
+W3A.003,3A,L'Ambroisie,FR,1,3 Michelin Stars,3-star since 1988,Bernard Pacaud
+W3A.004,3A,L'Arpège,FR,1,3 Michelin Stars,3-star since 1996,Alain Passard chef-owner
+W3A.005,3A,Pierre Gagnaire (Paris),FR,1,3 Michelin Stars + La Liste,3-star,
+W3A.006,3A,Le Cinq (Four Seasons George V),FR,1,3 Michelin Stars,3-star,Christian Le Squer
+W3A.007,3A,Epicure (Le Bristol),FR,1,3 Michelin Stars + Atout France Palace,3-star,Eric Frechon
+W3A.008,3A,Kei (Paris),FR,1,3 Michelin Stars,3-star since 2020,Kei Kobayashi
+W3A.009,3A,Plénitude (Cheval Blanc Paris),FR,1,3 Michelin Stars + LVMH portfolio,3-star,Arnaud Donckele
+W3A.010,3A,Le Pré Catelan,FR,1,3 Michelin Stars,3-star,Frédéric Anton
+W3A.011,3A,Geranium (Copenhagen),DK,1,3 Michelin Stars + World 50 Best #1,Multiple 50 Best awards,Rasmus Kofoed
+W3A.012,3A,Alchemist (Copenhagen),DK,1,2 Michelin Stars + World 50 Best,2-star,Rasmus Munk
+W3A.013,3A,Frantzén (Stockholm),SE,1,3 Michelin Stars + World 50 Best,3-star,Björn Frantzén
+W3A.014,3A,Schloss Schauenstein,CH,1,3 Michelin Stars + Relais & Châteaux,3-star,Andreas Caminada
+W3A.015,3A,Da Vittorio (Brusaporto),IT,1,3 Michelin Stars + Relais & Châteaux,3-star,Cerea family
+W3A.016,3A,Le Calandre (Rubano),IT,1,3 Michelin Stars,3-star,Massimiliano Alajmo
+W3A.017,3A,Reale (Castel di Sangro),IT,1,3 Michelin Stars,3-star,Niko Romito
+W3A.018,3A,Osteria Francescana,IT,1,3 Michelin Stars + World 50 Best,3-star + #1 World 50 Best 2018,Massimo Bottura
+W3A.019,3A,Piazza Duomo (Alba),IT,1,3 Michelin Stars,3-star,Enrico Crippa
+W3A.020,3A,Mirazur (Menton),FR,1,3 Michelin Stars + World 50 Best #1 (2019),3-star,Mauro Colagreco
+W3A.021,3A,The Fat Duck (Bray),UK,1,3 Michelin Stars + La Liste,3-star,Heston Blumenthal
+W3A.022,3A,Restaurant Gordon Ramsay (London),UK,1,3 Michelin Stars,3-star since 2001,
+W3A.023,3A,Core by Clare Smyth,UK,1,3 Michelin Stars + World 50 Best,3-star,Clare Smyth
+W3A.024,3A,Sukiyabashi Jiro (Tokyo),JP,1,World 50 Best Academy + heritage,Documentary subject — heritage,Jiro Ono
+W3A.025,3A,Sushi Saito (Tokyo),JP,1,3 Michelin Stars,3-star,Takashi Saito
+W3A.026,3A,Ryugin (Tokyo),JP,1,3 Michelin Stars + World 50 Best,3-star,Seiji Yamamoto
+W3A.027,3A,Quintessence (Tokyo),JP,1,3 Michelin Stars,3-star,Shuzo Kishida
+W3A.028,3A,Den (Tokyo),JP,1,2 Michelin Stars + World 50 Best,2-star + Asia 50 Best #1,Zaiyu Hasegawa
+W3A.029,3A,Eleven Madison Park (NY),US,1,3 Michelin Stars + World 50 Best #1 (2017),3-star,Daniel Humm
+W3A.030,3A,Per Se (NY),US,1,3 Michelin Stars,3-star,Thomas Keller team
+W3A.031,3A,The Inn at Little Washington,US,1,3 Michelin Stars + Relais & Châteaux,3-star,Patrick O'Connell
+W3A.032,3A,Atomix (NY),US,1,2 Michelin Stars + World 50 Best top 10,World 50 Best 2024 top 10,Junghyun Park
+W3A.033,3A,Le Bernardin (NY),US,1,3 Michelin Stars,3-star since 2005,Eric Ripert
+W3A.034,3A,Masa (NY),US,1,3 Michelin Stars,3-star,Masa Takayama
+W3A.035,3A,Atelier Crenn (SF),US,1,3 Michelin Stars,3-star,Dominique Crenn
+W3A.036,3A,Quince (SF),US,1,3 Michelin Stars,3-star,Michael Tusk
+W3A.037,3A,SingleThread (Healdsburg),US,1,3 Michelin Stars + Relais & Châteaux,3-star,Kyle Connaughton
+W3A.038,3A,Benu (SF),US,1,3 Michelin Stars,3-star,Corey Lee
+W3A.039,3A,Manresa (Los Gatos),US,1,3 Michelin Stars,3-star,David Kinch (legacy chef now closed)
+W3A.040,3A,Saison (SF),US,1,3 Michelin Stars,3-star,Joshua Skenes / now Joshua Skenes successor
+W3A.041,3A,Central (Lima),PE,1,World 50 Best #1 (2023),#1 World 50 Best 2023,Virgilio Martinez
+W3A.042,3A,Maido (Lima),PE,1,World 50 Best top 10,Asia 50 Best,Mitsuharu Tsumura
+W3A.043,3A,Pujol (CDMX),MX,1,World 50 Best top 20,World 50 Best,Enrique Olvera
+W3A.044,3A,Quintonil (CDMX),MX,1,World 50 Best top 10,World 50 Best,Jorge Vallejo
+W3A.045,3A,Mingles (Seoul),KR,1,2 Michelin Stars + Asia 50 Best top 5,Asia 50 Best,Mingoo Kang
+W3A.046,3A,Odette (Singapore),SG,1,3 Michelin Stars + Asia 50 Best,3-star,Julien Royer
+W3A.047,3A,Les Amis (Singapore),SG,1,3 Michelin Stars,3-star,Sebastien Lepinoy
+W3A.048,3A,Asador Etxebarri,ES,1,1 Michelin Star + World 50 Best top 3,Persistent top 3 World 50 Best,Bittor Arginzoniz
+W3A.049,3A,Mugaritz,ES,1,2 Michelin Stars + World 50 Best,World 50 Best,Andoni Aduriz
+W3A.050,3A,Akelarre (San Sebastián),ES,1,3 Michelin Stars,3-star,Pedro Subijana
+W3A.051,3A,Disfrutar (Barcelona),ES,1,2 Michelin Stars + World 50 Best top 2,#2 World 50 Best 2024,Mateu Casañas Oriol Castro Eduard Xatruch
+W3A.052,3A,DiverXO (Madrid),ES,1,3 Michelin Stars + World 50 Best,3-star,Dabiz Muñoz
+W3A.053,3A,Quique Dacosta (Dénia),ES,1,3 Michelin Stars,3-star,Quique Dacosta
+W3A.054,3A,Restaurant David Toutain,FR,1,2 Michelin Stars,2-star,David Toutain
+W3A.055,3A,Septime (Paris),FR,1,1 Michelin Star + World 50 Best,World 50 Best,Bertrand Grébaut
+W3A.056,3A,Le Chateaubriand (Paris),FR,1,World 50 Best historical,World 50 Best top 50 historically,Inaki Aizpitarte
+W3A.057,3A,Clamato (Paris),FR,2,Sister to Le Chateaubriand,Sister restaurant prestige,
+W3A.058,3A,Spring (Paris),FR,2,Chef-owner prestige,Daniel Rose,
+W3A.059,3A,Saturne (Paris),FR,2,Natural wine + ingredient-driven,Sven Chartier former,
+W3A.060,3A,Atera (NY),US,1,2 Michelin Stars,2-star,Ronny Emborg
+W3A.061,3A,Estela (NY),US,2,Restaurant Magazine 50 Best US,World 50 Best historical,Ignacio Mattos
+W3A.062,3A,Cosme (NY),US,2,Restaurant Magazine attention + Olvera,Sister to Pujol,
+W3A.063,3A,Le Bernardin (NY) — second listing,US,1,Eric Ripert flagship,See W3A.033,
+W3A.064,3A,Lazy Bear (SF),US,2,1 Michelin Star + cult following,Restaurant attention,David Barzelay
+W3A.065,3A,Cala (SF),US,2,Notable Mexican fine dining,Gabriela Cámara,
+W3A.066,3A,Coi (SF),US,2,2 Michelin Stars,2-star,Erik Anderson
+W3A.067,3A,Acquerello (SF),US,2,1 Michelin Star,Heritage Italian fine dining,Suzette Gresham
+W3A.068,3A,Le Clarence (Paris),FR,1,2 Michelin Stars + Domaine Clarence Dillon,2-star + Cheval Blanc partner,Christophe Pelé
+W3A.069,3A,Marsan par Helene Darroze,FR,1,1 Michelin Star + Connaught flagship,Restaurant flagship,Hélène Darroze
+W3A.070,3A,Brooklyn Fare,US,1,3 Michelin Stars,3-star,César Ramirez
+W3A.071,3B,Eric Frechon (Le Bristol),FR,1,3 Michelin Stars + Atout France Palace,See W3A.007,Palace hotel exec chef
+W3A.072,3B,Yannick Alléno (Cheval Blanc Courchevel),FR,1,3 Michelin Stars + LVMH portfolio,3-star palace hotel restaurant,
+W3A.073,3B,Mauro Colagreco (Mirazur and satellites),FR,1,3 Michelin Stars,Multi-property chef,
+W3A.074,3B,Heinz Beck (La Pergola Rome),IT,1,3 Michelin Stars + Rome Cavalieri,3-star at palace hotel,Heinz Beck
+W3A.075,3B,Niko Romito (Bulgari hotels),IT,1,3 Michelin Stars + LVMH portfolio (Bulgari Hotels),Multi-location Bulgari chef,Niko Romito
+W3A.076,3B,Massimo Bottura (Cavallino),IT,1,Ferrari Cavallino + Casa Maria Luigia,Multi-property,Cavallino partnership with Ferrari
+W3A.077,3B,Heston Blumenthal (Mandarin Oriental London),UK,1,3 Michelin Stars + Forbes 5-Star palace,Dinner by Heston at MO London,
+W3A.078,3B,Andrea Berton (Park Hyatt Milano),IT,1,1 Michelin Star + palace location,Park Hyatt Milano,
+W3A.079,3B,Glenn Viel (Oustau de Baumanière),FR,1,3 Michelin Stars + Relais & Châteaux,3-star at Relais & Châteaux property,
+W3A.080,3B,Christophe Hardiquest (Bon Bon Brussels),BE,1,2 Michelin Stars,2-star Belgium,
+W3A.081,3B,Akrame Benallal (Akrame Paris),FR,1,2 Michelin Stars,2-star,
+W3A.082,3B,Jérôme Banctel (La Réserve Paris),FR,1,2 Michelin Stars + La Réserve hotel,2-star at palace hotel,
+W3A.083,3B,Frédéric Vardon (Le 39V),FR,1,2 Michelin Stars + Hilton Paris Opéra,2-star at hotel,
+W3A.084,3B,Anne-Sophie Pic (Beau-Rivage Palace),FR,1,3 Michelin Stars total + Beau-Rivage exec chef,Multi-location,
+W3A.085,3B,Daniel Boulud (Daniel NY),US,1,2 Michelin Stars + multi-property,Multi-property luxury chef,
+W3A.086,3B,Eric Ripert (Le Bernardin),US,1,See W3A.033,Le Bernardin flagship,
+W3A.087,3B,Gabriel Kreuther,US,1,2 Michelin Stars + The Atlantic,Manhattan flagship,
+W3A.088,3C,Alain Ducasse Conseil,FR,1,Ducasse Group consulting arm,Established consulting arm,
+W3A.089,3C,Joël Robuchon Group consulting,FR,1,Robuchon Group consulting,Established consulting arm,
+W3A.090,3C,Wolfgang Puck consulting,US,1,Wolfgang Puck Companies,Established multi-property chef-consultant,
+W3A.091,3C,Nobu Matsuhisa consulting,JP/US,1,Nobu Hospitality,Established global consulting,
+W3A.092,3C,Tetsuya Wakuda consulting,AU/SG,1,Tetsuya's flagship + Waku Ghin,Established chef-consultant,
+W3A.093,3C,Daniel Boulud consulting,US,1,Dinex Group consulting,Established consulting arm,
+W3A.094,3C,Jean-Georges Vongerichten consulting,US,1,Jean-Georges Management,Established consulting arm,
+W3A.095,3C,Anne-Sophie Pic consulting,FR,1,Pic Group consulting,Established consulting arm,
+W3A.096,3C,Ferran Adrià (elBulli Foundation),ES,1,elBulli legacy + Foundation,Reference industry consulting figure,
+W3A.097,3C,Big Mamma Group (multi-brand),FR/UK,2,Multi-property restaurant group,Operations-led culinary direction,
+W3A.098,3B,Aman Group culinary direction,multi,1,Aman portfolio + Forbes 5-Star,Group culinary R&D,
+W3A.099,3B,Belmond culinary direction,multi,1,LVMH portfolio + Forbes 5-Star properties,Group culinary R&D,
+W3A.100,3B,Mandarin Oriental culinary direction,multi,1,Forbes 5-Star + Michelin starred at properties,Group culinary R&D,
+W3A.101,3B,Four Seasons culinary direction,multi,1,Forbes 5-Star + Michelin starred at properties,Group culinary R&D,
+W3A.102,3B,Cheval Blanc culinary direction,multi,1,LVMH portfolio,Multi-property culinary direction,
+W3A.103,3B,Bulgari Hotels culinary direction,multi,1,LVMH portfolio (Bulgari Hotels),Multi-property culinary direction,
+W3A.104,3B,Soho House culinary direction,multi,2,Brand + Cowshed group,Multi-property casual luxury,
+W3A.105,3A,Michelin 2-star ingredient-driven independents,multi,1,2 Michelin Stars + Restaurant Magazine attention,Catch-all for under-noticed 2-star chefs,Generic placeholder — verify per restaurant

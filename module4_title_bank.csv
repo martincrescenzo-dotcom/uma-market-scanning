@@ -1,0 +1,70 @@
+title_id,sub_segment,seniority,language,title,notes
+T4A.001,4A,target,EN,Professor,Primary target
+T4A.002,4A,target,EN,Full Professor,Primary target
+T4A.003,4A,target,EN,Associate Professor,Primary target
+T4A.004,4A,target,EN,Senior Lecturer,Primary target UK system
+T4A.005,4A,target,EN,Reader,Primary target UK system
+T4A.006,4A,target,EN,Senior Researcher,Primary target
+T4A.007,4A,target,EN,Research Director,Primary target
+T4A.008,4A,target,EN,Director of Research,Primary target
+T4A.009,4A,target,EN,Department Chair,Department-level
+T4A.010,4A,target,EN,Department Head,Department-level
+T4A.011,4A,target,EN,Director Food Studies,Department director
+T4A.012,4A,target,EN,Director Anthropology,Department director
+T4A.013,4A,target,EN,Director Ethnobotany,Department director
+T4A.014,4A,target,EN,Chair Food Studies,Endowed chair
+T4A.015,4A,target,EN,Distinguished Professor,Endowed/distinguished
+T4A.016,4A,target,EN,Visiting Professor,Visiting appointments
+T4A.017,4A,target,FR,Professeur,Primary target
+T4A.018,4A,target,FR,Professeur des Universités,Primary target
+T4A.019,4A,target,FR,Maître de Conférences,Primary target
+T4A.020,4A,target,FR,Directeur d'Études,EHESS senior researcher
+T4A.021,4A,target,FR,Chercheur,General researcher
+T4A.022,4A,target,FR,Directeur de Recherche,CNRS senior researcher
+T4A.023,4A,target,FR,Chargé de Recherche,CNRS researcher
+T4A.024,4A,target,IT,Professore Ordinario,Italian full professor
+T4A.025,4A,target,IT,Professore Associato,Italian associate professor
+T4A.026,4A,target,IT,Ricercatore,Italian researcher
+T4A.027,4A,target,IT,Direttore di Ricerca,Italian senior researcher
+T4A.028,4A,target,ES,Catedrático,Spanish full professor
+T4A.029,4A,target,ES,Profesor Titular,Spanish associate professor
+T4A.030,4A,target,ES,Investigador Principal,Spanish senior researcher
+T4A.031,4A,target,JA,教授,Japanese professor
+T4A.032,4A,target,JA,准教授,Japanese associate professor
+T4A.033,4A,target,JA,研究員,Japanese researcher
+T4A.034,4A,target,DE,Professor,German professor
+T4A.035,4A,target,DE,Doktor,German doctor
+T4A.036,4A,target,DE,Forschungsleiter,German research director
+T4A.037,4A,-1,EN,Assistant Professor,Junior tenured-track
+T4A.038,4A,-1,EN,Lecturer,UK lecturer level
+T4A.039,4A,-1,EN,Postdoctoral Researcher,Postdoc
+T4A.040,4A,-1,EN,Postdoctoral Fellow,Postdoc
+T4A.041,4A,-1,EN,Research Fellow,Postdoc-equivalent
+T4A.042,4A,-1,FR,Doctorant,PhD student (rarely target)
+T4A.043,4A,-1,FR,Post-Doctorant,Postdoc
+T4A.044,4A,-1,FR,Maître Assistant,Junior academic
+T4A.045,4A,+1,EN,Dean,College-level senior
+T4A.046,4A,+1,EN,Director of Centre,Research centre director
+T4A.047,4A,+1,EN,Director of Institute,Research institute director
+T4A.048,4A,+1,FR,Doyen,Dean French
+T4A.049,4A,+1,FR,Directeur de Centre,Centre director
+T4A.050,4A,+1,FR,Directeur d'Institut,Institute director
+T4B.001,4B,target,EN,Independent Researcher,Independent scholar
+T4B.002,4B,target,EN,Independent Scholar,Independent scholar
+T4B.003,4B,target,EN,Visiting Scholar,Independent or visiting
+T4B.004,4B,target,EN,Senior Fellow,Independent senior
+T4B.005,4B,target,EN,Curator (food culture),Museum/foundation
+T4B.006,4B,target,EN,Director (food foundation),Foundation director
+T4B.007,4B,target,EN,Founder Food Heritage,Independent founder
+T4B.008,4B,target,FR,Chercheur Indépendant,Independent French
+T4B.009,4B,target,FR,Chercheur Affilié,Affiliated researcher
+T4B.010,4B,target,FR,Conservateur,Curator
+T4B.011,4B,target,IT,Ricercatore Indipendente,Independent Italian
+T4B.012,4B,target,IT,Conservatore,Curator Italian
+T4B.013,4B,target,EN,Editor (academic food journal),Journal editor
+T4B.014,4B,target,EN,Editor-in-Chief (academic food journal),Journal editor
+T4B.015,4B,target,EN,Academic Director Food Foundation,Slow Food etc.
+T4B.016,4B,target,EN,Food Heritage Specialist,Specialist position
+T4B.017,4A+4B,lateral,EN,Author and Researcher,Hybrid
+T4B.018,4A+4B,lateral,EN,Author Food History,Hybrid scholar-writer
+T4B.019,4A+4B,lateral,FR,Auteur et Chercheur,Hybrid French

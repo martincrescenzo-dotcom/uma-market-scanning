@@ -1,0 +1,51 @@
+Enrichment queue (master PASS, not yet billed): 518 contacts
+
+Batch 1/6  (100 contacts)
+  enrichment_id: 403cf367-2d09-4304-9b7d-081ddcf22c68
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+  Finished — 100 results
+  Master updated: 70 ENRICHED, 30 NO_CONTACT
+
+Batch 2/6  (100 contacts)
+  enrichment_id: 9804a734-3a8c-4778-956d-5b1f1e70335f
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+  Finished — 100 results
+  Master updated: 80 ENRICHED, 20 NO_CONTACT
+
+Batch 3/6  (100 contacts)
+  enrichment_id: 0f6b0d30-affd-4f4e-9287-ff32bf23469f
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+  Finished — 100 results
+  Master updated: 76 ENRICHED, 24 NO_CONTACT
+
+Batch 4/6  (100 contacts)
+  enrichment_id: 345873f5-b7f7-40ee-a7fb-144f1996f5fe
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+    Status: IN_PROGRESS — waiting 30s
+Traceback (most recent call last):
+  File "C:\Users\nicol\Documents\0. UMA Sync\Market scanning\agent3_fullenrich.py", line 285, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\nicol\Documents\0. UMA Sync\Market scanning\agent3_fullenrich.py", line 269, in main
+    results = poll_until_done(eid)
+  File "C:\Users\nicol\Documents\0. UMA Sync\Market scanning\agent3_fullenrich.py", line 137, in poll_until_done
+    resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nicol\AppData\Roaming\Python\Python314\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://app.fullenrich.com/api/v1/contact/enrich/bulk/345873f5-b7f7-40ee-a7fb-144f1996f5fe

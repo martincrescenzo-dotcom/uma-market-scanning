@@ -1,0 +1,5 @@
+dork_id,url,title,snippet,harvest_date,duplicate,verification_status,hook_density,route_to_module,notes
+2A.D003,https://be.linkedin.com/in/joachim-schoemans-3777393b,,,20260622,false,NEEDS_REVIEW,,,
+2A.D021,https://fr.linkedin.com/in/j%C3%A9r%C3%B4me-leray-bora,,,20260620,false,WRONG_MODULE,,1,, not F&F industry
+2A.D003,https://ch.linkedin.com/in/philsoderberg,,,20260622,false,FAIL_GATE1,,,, not an F&F institution
+2A.D003,https://at.linkedin.com/in/zita-hegedus,,,20260622,false,FAIL_GATE1,,,, no F&F/naturals dimension

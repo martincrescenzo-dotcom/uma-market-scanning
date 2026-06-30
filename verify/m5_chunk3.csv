@@ -1,0 +1,124 @@
+dork_id,url,title,snippet,harvest_date,duplicate,verification_status,hook_density,route_to_module,notes
+5A.D007,https://in.linkedin.com/in/meher-bajwa-09754721,,,20260622,false,PASS,,,
+5A.D020,https://www.linkedin.com/in/melhansche,,,20260621,false,PASS,,,
+5A.D018,https://uk.linkedin.com/in/melissa-thompson-4512a015,,,20260621,false,PASS,,,
+5A.D024,https://www.linkedin.com/in/meredith-tate-97a34114,,,20260621,false,FAIL_GATE2,,,
+5A.D013,https://www.linkedin.com/in/mialeimkuhler,,,20260621,false,PASS,,,, food writing
+5A.D011,https://www.linkedin.com/in/michael-gardiner-38b0ab8,,,20260621,false,NEEDS_REVIEW,,,, no bylines/outlet shown
+5A.D017,https://mx.linkedin.com/in/michael-snyder-707b20a0,,,20260621,false,PASS,,,
+5A.D006,https://it.linkedin.com/in/michele-weiss-18993259,,,20260621,false,FAIL_GATE1,,,
+5A.D024,https://www.linkedin.com/in/michelle-hoffman-05693915,,,20260621,false,NEEDS_REVIEW,,,, genre/food focus unclear
+5A.D003,https://www.linkedin.com/in/michelle-rogers-editor,,,20260621,false,NEEDS_REVIEW,,,, current outlet not shown
+5A.D011,https://www.linkedin.com/in/mike-sutter-79846670,,,20260621,false,PASS,,,
+5A.D015,https://www.linkedin.com/in/mikeshethar,,,20260621,false,FAIL_GATE1,,,
+5A.D022,https://uk.linkedin.com/in/mmacwhirter,,,20260621,false,FAIL_GATE2,,,, not food focus
+5A.D022,https://uk.linkedin.com/in/mollyflatt,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D008,https://uk.linkedin.com/in/natasha-hughes-mw-5b046724,,,20260621,false,PASS,,,, bylines Decanter/JancisRobinson
+5A.D008,https://www.linkedin.com/in/neil-bernardi-mw-0a02b969,,,20260621,false,WRONG_MODULE,,6,, operator not writer
+5A.D024,https://in.linkedin.com/in/neil-dsilva,,,20260621,false,FAIL_GATE2,,,, not food writer
+5A.D017,https://www.linkedin.com/in/ngill,,,20260621,false,PASS,,,, bylines Conde Nast Traveler; editor
+5A.D022,https://www.linkedin.com/in/nick-kristof,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D020,https://jo.linkedin.com/in/nicodingemans,,,20260621,false,WRONG_MODULE,,6,, primary identity is the venture
+5A.D017,https://uk.linkedin.com/in/nicola-richman-741671b5,,,20260621,false,FAIL_GATE1,,,, recipes in minor outlet
+5A.D009,https://www.linkedin.com/in/nik-sharma-9b49012b,,,20260621,false,PASS,,,
+5A.D013,https://www.linkedin.com/in/nikitalrichardson,,,20260621,false,PASS,,,, NYT
+5A.D011,https://ca.linkedin.com/in/norene-gilletz-16a9765,,,20260621,false,FAIL_GATE1,,,, non-premium outlet
+5A.D007,https://jp.linkedin.com/in/nozomi-kosaka-0bba621b2,,,20260621,false,FAIL_GATE2,,,, not food; dancyu past
+5A.D018,https://www.linkedin.com/in/nylah-iqbal-muhammad-266704326,,,20260621,false,PASS,,,, IACP finalist
+5A.D024,https://www.linkedin.com/in/oliviaabtahi,,,20260621,false,FAIL_GATE2,,,, not food writer
+5A.D006,https://it.linkedin.com/in/omar-lapecia-bis-4787314b,,,20260621,false,FAIL_GATE2,,,
+5A.D020,https://it.linkedin.com/in/orazio-vagnozzi-a2994044,,,20260621,false,PASS,,,, established Italian food site
+5A.D001,https://www.linkedin.com/in/owenscb,,,20260621,false,PASS,,,, bylines F&W, Bon Appetit, Saveur
+5A.D016,https://www.linkedin.com/in/parkersmart,,,20260621,false,FAIL_GATE2,,,, not a food writer
+5A.D009,https://www.linkedin.com/in/pat-tanumihardja-5848434,,,20260621,false,NEEDS_REVIEW,,,
+5A.D022,https://uk.linkedin.com/in/paul-davies-792171b,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D011,https://uk.linkedin.com/in/paul-w-02971437,,,20260621,false,NEEDS_REVIEW,,,, outlets unnamed/unverifiable
+5A.D014,https://uk.linkedin.com/in/paulvittles,,,20260621,false,FAIL_GATE2,,,
+5A.D011,https://www.linkedin.com/in/pete-wells-6990a26,,,20260621,false,PASS,,,
+5A.D022,https://uk.linkedin.com/in/peter-ward-a7055512,,,20260621,false,NEEDS_REVIEW,,,, beat and outlets not shown
+5A.D022,https://www.linkedin.com/in/petergreennews,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D015,https://www.linkedin.com/in/peterkyeung,,,20260621,false,FAIL_GATE2,,,, not food writer
+5A.D016,https://www.linkedin.com/in/pfriedman,,,20260621,false,NEEDS_REVIEW,,,
+5A.D011,https://uk.linkedin.com/in/phil-cook-b1275064,,,20260621,false,FAIL_GATE1,,,, no measurable readership
+5A.D011,https://www.linkedin.com/in/phoebe-fry-778639161,,,20260621,false,NEEDS_REVIEW,,,, no bylines shown
+5A.D002,https://uk.linkedin.com/in/pip-rich-formerly-mccormac-607082139,,,20260621,false,NEEDS_REVIEW,,,, current publication not named
+5A.D009,https://www.linkedin.com/in/polina-chesnakova-6b261277,,,20260621,false,NEEDS_REVIEW,,,, retail role
+5A.D009,https://www.linkedin.com/in/priscillamartel,,,20260621,false,FAIL_GATE2,,,
+5A.D015,https://www.linkedin.com/in/rachel-belle-b761a724,,,20260621,false,NEEDS_REVIEW,,,
+5A.D024,https://www.linkedin.com/in/rachel-j-good-bb01b8169,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D009,https://www.linkedin.com/in/rachelrappaport,,,20260621,false,NEEDS_REVIEW,,,
+5A.D016,https://www.linkedin.com/in/raj-bhattacharya-bb140265,,,20260621,false,WRONG_MODULE,,6,, not a writer
+5A.D003,https://www.linkedin.com/in/ray-isle-4348485,,,20260621,false,PASS,,,
+5A.D022,https://www.linkedin.com/in/realrobrosenthal,,,20260621,false,NEEDS_REVIEW,,,, no outlet shown
+5A.D003,https://www.linkedin.com/in/rebecca-firkser,,,20260621,false,PASS,,,
+5A.D008,https://uk.linkedin.com/in/rebeccagibb,,,20260621,false,PASS,,,, Vinous editor (W5A.063)
+5A.D018,https://be.linkedin.com/in/regula-ysewijn-6b25bb23,,,20260621,false,PASS,,,
+5A.D008,https://sg.linkedin.com/in/richardhemmingmw,,,20260621,false,PASS,,,, JancisRobinson.com (W5A.064)
+5A.D016,https://ca.linkedin.com/in/risa-worth-42771934,,,20260621,false,NEEDS_REVIEW,,,
+5A.D022,https://uk.linkedin.com/in/robinjarossi,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D006,https://it.linkedin.com/in/roccocatalano74,,,20260621,false,NEEDS_REVIEW,,,
+5A.D008,https://uk.linkedin.com/in/rupert-millar-75446477,,,20260621,false,PASS,,,
+5A.D011,https://www.linkedin.com/in/ryan-sutton,,,20260621,false,PASS,,,
+5A.D020,https://www.linkedin.com/in/sam-chapple-sokol-88031140,,,20260621,false,PASS,,,, food
+5A.D009,https://www.linkedin.com/in/sandy-gluck-03b93b11,,,20260621,false,NEEDS_REVIEW,,,
+5A.D009,https://www.linkedin.com/in/sarah-chase-215a7138,,,20260621,false,NEEDS_REVIEW,,,
+5A.D001,https://au.linkedin.com/in/sarah-hobbs-81976a53,,,20260621,false,FAIL_GATE1,,,, not editorial publication
+5A.D008,https://uk.linkedin.com/in/sarah-jane-evans-mw-21481730,,,20260621,false,PASS,,,, Contributing Editor Decanter (W5A.061)
+5A.D003,https://www.linkedin.com/in/sean-mccusker-479825151,,,20260621,false,FAIL_GATE2,,,
+5A.D007,https://sg.linkedin.com/in/sean-sadie-tham,,,20260621,false,FAIL_GATE2,,,, not an editorial role
+5A.D022,https://uk.linkedin.com/in/seren-charrington-hollins-2477102b,,,20260621,false,NEEDS_REVIEW,,,
+5A.D024,https://www.linkedin.com/in/sfbowen,,,20260621,false,FAIL_GATE2,,,, publisher staff not writer
+5A.D022,https://www.linkedin.com/in/shane-mitchell-00456586,,,20260621,false,PASS,,,, Best American Food Writing
+5A.D017,https://www.linkedin.com/in/sharonmcdonnellsf,,,20260621,false,PASS,,,, bylines Food & Wine, CN Traveler
+5A.D013,https://www.linkedin.com/in/shaunchavis,,,20260621,false,FAIL_GATE2,,,
+5A.D013,https://www.linkedin.com/in/shindychen,,,20260621,false,PASS,,,
+5A.D009,https://ca.linkedin.com/in/signe-langford-40425a4,,,20260621,false,NEEDS_REVIEW,,,
+5A.D018,https://uk.linkedin.com/in/silvana-franco-100,,,20260621,false,NEEDS_REVIEW,,,
+5A.D003,https://www.linkedin.com/in/silvananardone,,,20260621,false,FAIL_GATE2,,,
+5A.D017,https://www.linkedin.com/in/simmonskrista,,,20260621,false,PASS,,,, bylines CN Traveler, T+L, LAT
+5A.D022,https://fr.linkedin.com/in/simonconstable,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D024,https://it.linkedin.com/in/simonebilardo,,,20260621,false,FAIL_GATE2,,,, not food writer
+5A.D024,https://www.linkedin.com/in/skaneauthor,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D022,https://uk.linkedin.com/in/solange-berchemin-5b336b30,,,20260621,false,NEEDS_REVIEW,,,
+5A.D018,https://www.linkedin.com/in/soleil-ho-085532166,,,20260621,false,PASS,,,, James Beard Award winner
+5A.D014,https://www.linkedin.com/in/sophie-cantine,,,20260621,false,FAIL_GATE2,,,, not editorial
+5A.D002,https://www.linkedin.com/in/sophie-menin-8b11128,,,20260621,false,PASS,,,
+5A.D016,https://www.linkedin.com/in/spilled-milk-catering-b1173715a,,,20260621,false,WRONG_MODULE,,6,, not a writer
+5A.D001,https://www.linkedin.com/in/stacyadimando,,,20260621,false,PASS,,,
+5A.D024,https://www.linkedin.com/in/starrevartan,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D001,https://www.linkedin.com/in/stephanielwu,,,20260621,false,PASS,,,
+5A.D020,https://www.linkedin.com/in/stephanieswane,,,20260621,false,PASS,,,, premier food publishing
+5A.D015,https://www.linkedin.com/in/stephencusato,,,20260621,false,FAIL_GATE1,,,, no editorial track
+5A.D024,https://www.linkedin.com/in/stevesimonphoto,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D011,https://uk.linkedin.com/in/sudi-pigott-b4589b12,,,20260621,false,NEEDS_REVIEW,,,
+5A.D002,https://www.linkedin.com/in/sujitlin,,,20260621,false,FAIL_GATE2,,,
+5A.D024,https://ca.linkedin.com/in/susan-doherty-hannaford-8952362a,,,20260621,false,NEEDS_REVIEW,,,, genre/food focus not shown
+5A.D009,https://www.linkedin.com/in/susan-puckett-58511610,,,20260621,false,NEEDS_REVIEW,,,
+5A.D022,https://www.linkedin.com/in/susan-reimer-8890639,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D024,https://uk.linkedin.com/in/suzanne-lambert-06489989,,,20260621,false,NEEDS_REVIEW,,,, subject matter not shown
+5A.D013,https://www.linkedin.com/in/suzannenuyen,,,20260621,false,NEEDS_REVIEW,,,
+5A.D016,https://www.linkedin.com/in/swift-sally-016032175,,,20260621,false,PASS,,,, food media
+5A.D002,https://www.linkedin.com/in/sylvie-bigar-1b16487,,,20260621,false,PASS,,,, bylines Departures, T+L, Le Figaro
+5A.D007,https://jp.linkedin.com/in/takehiko-kawakubo-3052b246,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D024,https://www.linkedin.com/in/tamekafryerbrown,,,20260621,false,FAIL_GATE2,,,, not food writer
+5A.D008,https://uk.linkedin.com/in/tamlyn-currin-2941b27,,,20260621,false,PASS,,,
+5A.D024,https://au.linkedin.com/in/taniafarrellyispybrandstrategy,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D002,https://www.linkedin.com/in/tarajia-morrell-76620242,,,20260621,false,FAIL_GATE2,,,
+5A.D007,https://jp.linkedin.com/in/taro-fuse-9282bb61,,,20260621,false,FAIL_GATE2,,,, business not food
+5A.D024,https://uk.linkedin.com/in/telnix,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D011,https://uk.linkedin.com/in/tgjohnston,,,20260621,false,FAIL_GATE1,,,, no track record
+5A.D003,https://www.linkedin.com/in/thebottletalk,,,20260621,false,FAIL_GATE1,,,, no writing track record
+5A.D015,https://www.linkedin.com/in/thewhetpalette,,,20260621,false,NEEDS_REVIEW,,,
+5A.D008,https://www.linkedin.com/in/timmarsonmw,,,20260621,false,NEEDS_REVIEW,,,
+5A.D008,https://uk.linkedin.com/in/tom-hewson-a152982a5,,,20260621,false,PASS,,,
+5A.D003,https://www.linkedin.com/in/toni-tipton-martin-61a1708,,,20260621,false,PASS,,,
+5A.D016,https://www.linkedin.com/in/trevor-george-740277205,,,20260621,false,FAIL_GATE2,,,, not a writer
+5A.D007,https://hk.linkedin.com/in/tricia-li-01aa3436a,,,20260621,false,FAIL_GATE2,,,
+5A.D009,https://www.linkedin.com/in/victoireloup,,,20260621,false,PASS,,,, bylines Le Fooding (W5A.025), cookbook
+5A.D002,https://www.linkedin.com/in/victoria-bouloubasi,,,20260621,false,NEEDS_REVIEW,,,
+5A.D022,https://uk.linkedin.com/in/virginia-urquhart-stewart-60788b5,,,20260621,false,FAIL_GATE2,,,, not food
+5A.D018,https://www.linkedin.com/in/virginiawillis,,,20260621,false,PASS,,,
+5A.D002,https://ca.linkedin.com/in/viwalsh,,,20260621,false,PASS,,,, bylines Toronto Life, Food & Drink
+5A.D022,https://www.linkedin.com/in/von-diaz-1b28893,,,20260621,false,PASS,,,
+5A.D015,https://www.linkedin.com/in/wendy-evegan-7a223211,,,20260621,false,FAIL_GATE1,,,
+5A.D011,https://www.linkedin.com/in/wini-moranville-34856a7,,,20260621,false,NEEDS_REVIEW,,,

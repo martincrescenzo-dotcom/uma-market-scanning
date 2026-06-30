@@ -1,0 +1,136 @@
+title_id,sub_segment,seniority,language,title,notes
+T2A.001,2A,-1,EN,Senior Naturals Sourcing Manager,Lock to institution
+T2A.002,2A,-1,EN,Senior Raw Materials Buyer,Lock to institution
+T2A.003,2A,-1,EN,Naturals Sourcing Manager,Lock to institution
+T2A.004,2A,-1,EN,Raw Materials Procurement Manager,Lock to institution
+T2A.005,2A,-1,EN,Essential Oils Procurement Manager,Lock to institution
+T2A.006,2A,-1,EN,Senior Sourcing Specialist Naturals,Lock to institution
+T2A.007,2A,-1,FR,Acheteur Senior Matières Premières,Lock to institution
+T2A.008,2A,-1,FR,Acheteur Naturels,Lock to institution
+T2A.009,2A,-1,FR,Responsable Achats Naturels,Lock to institution
+T2A.010,2A,-1,DE,Senior Einkäufer Rohstoffe,Lock to institution
+T2A.011,2A,-1,DE,Einkäufer Naturals,Lock to institution
+T2A.012,2A,target,EN,Head of Naturals Sourcing,Primary target
+T2A.013,2A,target,EN,Head of Raw Materials,Primary target
+T2A.014,2A,target,EN,Director of Naturals Procurement,Primary target
+T2A.015,2A,target,EN,Director Raw Materials Sourcing,Primary target
+T2A.016,2A,target,EN,Director Essential Oils Sourcing,Primary target
+T2A.017,2A,target,EN,Director Botanical Sourcing,Primary target
+T2A.018,2A,target,EN,Head of Sustainable Sourcing,Primary target
+T2A.019,2A,target,EN,Head of Botanical Ingredients,Primary target
+T2A.020,2A,target,EN,Director of Procurement Naturals,Primary target
+T2A.021,2A,target,EN,Sourcing Director Naturals,Primary target
+T2A.022,2A,target,FR,Directeur Sourcing Naturels,Primary target
+T2A.023,2A,target,FR,Directeur Achats Matières Premières,Primary target
+T2A.024,2A,target,FR,Directeur Filière Naturels,Primary target
+T2A.025,2A,target,FR,Responsable Sourcing Naturels,Primary target
+T2A.026,2A,target,FR,Directeur Matières Premières Naturelles,Primary target
+T2A.027,2A,target,FR,Directeur Approvisionnement Naturels,Primary target
+T2A.028,2A,target,DE,Leiter Rohstoffeinkauf,Primary target
+T2A.029,2A,target,DE,Direktor Naturstoffe,Primary target
+T2A.030,2A,target,DE,Leiter Naturals,Primary target
+T2A.031,2A,target,IT,Direttore Sourcing Materie Prime,Primary target
+T2A.032,2A,target,IT,Responsabile Acquisti Naturali,Primary target
+T2A.033,2A,target,JA,天然原料調達部長,Primary target
+T2A.034,2A,target,JA,原料調達部長,Primary target
+T2A.035,2A,+1,EN,VP Naturals Sourcing,Strategic context
+T2A.036,2A,+1,EN,VP Raw Materials,Strategic context
+T2A.037,2A,+1,EN,Global Head of Sourcing,Strategic context
+T2A.038,2A,+1,EN,Chief Procurement Officer Naturals,Strategic context
+T2A.039,2A,+1,FR,Vice-Président Sourcing,Strategic context
+T2A.040,2A,+1,FR,Directeur Général Sourcing,Strategic context
+T2A.101,2B,-1,EN,Senior Perfumer,Lock to institution
+T2A.102,2B,-1,EN,Perfumer,Lock to top-tier institution
+T2A.103,2B,-1,EN,Fragrance Creation Specialist,Lock to institution
+T2A.104,2B,-1,FR,Parfumeur Senior,Lock to institution
+T2A.105,2B,-1,FR,Parfumeur Créateur,Lock to institution
+T2A.106,2B,-1,DE,Senior Parfümeur,Lock to institution
+T2A.107,2B,-1,JA,シニアパフューマー,Lock to institution
+T2A.108,2B,target,EN,Master Perfumer,Primary target
+T2A.109,2B,target,EN,Head of Naturals Creation,Primary target
+T2A.110,2B,target,EN,Principal Perfumer,Primary target
+T2A.111,2B,target,EN,Lead Perfumer,Primary target
+T2A.112,2B,target,EN,Creative Director Perfumery,Primary target
+T2A.113,2B,target,EN,Head of Perfumery,Primary target
+T2A.114,2B,target,FR,Parfumeur Maître,Primary target
+T2A.115,2B,target,FR,Maître Parfumeur,Primary target
+T2A.116,2B,target,FR,Directeur Création Parfums,Primary target
+T2A.117,2B,target,FR,Directeur Création Olfactive,Primary target
+T2A.118,2B,target,FR,Nez,Primary target — French term for perfumer
+T2A.119,2B,target,FR,Parfumeur Principal,Primary target
+T2A.120,2B,target,IT,Maestro Profumiere,Primary target
+T2A.121,2B,target,IT,Direttore Creativo Profumeria,Primary target
+T2A.122,2B,target,DE,Master Parfümeur,Primary target
+T2A.123,2B,target,JA,マスターパフューマー,Primary target
+T2A.124,2B,+1,EN,VP Perfumery Creation,Strategic context
+T2A.125,2B,+1,EN,Chief Perfumer,Strategic context
+T2A.126,2B,+1,FR,Directeur Général Création,Strategic context
+T2A.201,2C,-1,EN,Senior Flavorist,Lock to institution
+T2A.202,2C,-1,EN,Flavorist,Lock to top-tier institution
+T2A.203,2C,-1,EN,Senior Flavor Chemist,Lock to institution
+T2A.204,2C,-1,FR,Aromaticien Senior,Lock to institution
+T2A.205,2C,-1,FR,Aromaticien,Lock to top-tier institution
+T2A.206,2C,target,EN,Master Flavorist,Primary target
+T2A.207,2C,target,EN,Principal Flavorist,Primary target
+T2A.208,2C,target,EN,Lead Flavorist,Primary target
+T2A.209,2C,target,EN,Head of Naturals Flavor Creation,Primary target
+T2A.210,2C,target,EN,Director Flavor Creation,Primary target
+T2A.211,2C,target,EN,Head of Flavor Naturals,Primary target
+T2A.212,2C,target,EN,Creative Director Flavor,Primary target
+T2A.213,2C,target,EN,Senior Director Flavor R&D,Primary target
+T2A.214,2C,target,FR,Maître Aromaticien,Primary target
+T2A.215,2C,target,FR,Directeur Création Arômes,Primary target
+T2A.216,2C,target,FR,Directeur Aromatique,Primary target
+T2A.217,2C,target,FR,Directeur R&D Arômes,Primary target
+T2A.218,2C,target,DE,Master Flavorist,Primary target
+T2A.219,2C,target,JA,マスターフレーバリスト,Primary target
+T2A.220,2C,+1,EN,VP Flavor Creation,Strategic context
+T2A.221,2C,+1,EN,Chief Flavorist,Strategic context
+T2A.301,2D,-1,EN,Junior Perfumer,Mid-senior creative entry
+T2A.302,2D,-1,EN,Application Perfumer,Lock to institution
+T2A.303,2D,-1,EN,Junior Flavorist,Mid-senior creative entry
+T2A.304,2D,-1,EN,Flavor Applications Specialist,Lock to institution
+T2A.305,2D,-1,EN,Fragrance Application Specialist,Lock to institution
+T2A.306,2D,-1,EN,Beverage Flavor Applications,Lock to institution
+T2A.307,2D,-1,EN,Confectionery Flavor Applications,Lock to institution
+T2A.308,2D,-1,EN,Dairy Flavor Applications,Lock to institution
+T2A.309,2D,target,EN,Senior Application Perfumer,Mid-senior creative
+T2A.310,2D,target,EN,Senior Flavor Applications Manager,Mid-senior creative
+T2A.311,2D,target,EN,Creative Perfumer,Mid-senior creative
+T2A.312,2D,target,EN,Lead Flavor Applications,Mid-senior creative
+T2A.313,2D,target,EN,Head of Flavor Applications,Mid-senior target
+T2A.314,2D,target,EN,Head of Beverage Flavor,Mid-senior target
+T2A.315,2D,target,EN,Head of Confectionery Flavor,Mid-senior target
+T2A.316,2D,target,EN,Senior Director Flavor Application,Mid-senior target
+T2A.317,2D,target,FR,Parfumeur Application Senior,Mid-senior creative
+T2A.318,2D,target,FR,Aromaticien Application Senior,Mid-senior creative
+T2A.319,2D,target,FR,Directeur Application Arômes,Mid-senior target
+T2A.320,2D,target,FR,Responsable Application Parfums,Mid-senior target
+T2A.401,2E,target,EN,Founder,Independent broker
+T2A.402,2E,target,EN,Owner,Independent broker
+T2A.403,2E,target,EN,Director,Independent broker — lock to institution
+T2A.404,2E,target,EN,Managing Director,Independent broker
+T2A.405,2E,target,EN,General Manager,Independent broker
+T2A.406,2E,target,EN,CEO,Independent broker
+T2A.407,2E,target,EN,Head of Sourcing,Independent broker
+T2A.408,2E,target,EN,Procurement Director,Independent broker
+T2A.409,2E,target,EN,Truffle Buyer,Specialist broker
+T2A.410,2E,target,EN,Saffron Buyer,Specialist broker
+T2A.411,2E,target,EN,Spice Buyer,Specialist broker
+T2A.412,2E,target,EN,Vanilla Sourcing Lead,Specialist broker
+T2A.413,2E,target,FR,Fondateur,Independent broker
+T2A.414,2E,target,FR,Propriétaire,Independent broker
+T2A.415,2E,target,FR,Directeur Général,Independent broker
+T2A.416,2E,target,FR,Directeur Sourcing,Independent broker
+T2A.417,2E,target,IT,Fondatore,Independent broker
+T2A.418,2E,target,IT,Direttore,Independent broker
+T2A.419,2E,target,IT,Amministratore Delegato,Independent broker
+T2A.420,2E,target,ES,Fundador,Independent broker
+T2A.421,2E,target,ES,Director General,Independent broker
+T2A.501,all,lateral,EN,Innovation Director Naturals,Cross-cutting role
+T2A.502,all,lateral,EN,Director Open Innovation Naturals,Cross-cutting
+T2A.503,all,lateral,EN,Sustainable Naturals Lead,Cross-cutting
+T2A.504,all,lateral,EN,Director Biotech Ingredients,Cross-cutting — biotech naturals
+T2A.505,all,lateral,EN,Director New Naturals,Cross-cutting
+T2A.506,all,lateral,FR,Directeur Innovation Naturels,Cross-cutting
+T2A.507,all,lateral,FR,Directeur Biotech Naturels,Cross-cutting
